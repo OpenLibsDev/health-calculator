@@ -1,0 +1,46 @@
+{
+  "name": "@openlibsdev/health-calculator",
+  "version": "1.0.0",
+  "description": "Health calculators: BMI, ideal weight, body fat, calories, heart rate zones, WHO child growth, pregnancy and others, plus a food log and a weight diary. Pure functions, no network.",
+  "type": "module",
+  "main": "./src/health-calculator.js",
+  "module": "./src/health-calculator.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/health-calculator.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "openlibs",
+    "esm",
+    "browser",
+    "health",
+    "calculator"
+  ],
+  "license": "MIT",
+  "author": "OpenLibsDev",
+  "homepage": "https://openlibs.dev/en/app/health-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenLibsDev/health-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenLibsDev/health-calculator/issues"
+  },
+  "dependencies": {
+    "@openlibsdev/font-forge": "^1.0.0",
+    "@openlibsdev/image-forge": "^1.0.0"
+  }
+}
