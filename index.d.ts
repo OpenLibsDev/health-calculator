@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/health-calculator 1.0.0
+// Type definitions for @openlibsdev/health-calculator 1.0.1
 // Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/health-calculator/
 /** Health calculators: BMI, ideal weight, body fat, calories, heart rate zones, WHO child growth, pregnancy and others, plus a food log and a weight diary. Pure functions, no network. */
 declare const HealthCalculator: {

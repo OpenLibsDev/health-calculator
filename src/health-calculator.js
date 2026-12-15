@@ -37,7 +37,7 @@
 import { listNamedColors, namedColorTexts, findNamedColor } from "@openlibsdev/image-forge";
 import { textFontData } from "@openlibsdev/font-forge";
 
-const APP = { name: "Health-Calculator", version: "1.0.0", created: "2026-11-13" };
+const APP = { name: "Health-Calculator", version: "1.0.1", created: "2026-11-13" };
 const COLOR = { blue: "#3b82f6", cyan: "#22d3ee", good: "#10b981", green: "#22c55e", warn: "#f59e0b", orange: "#f97316", bad: "#ef4444", dark: "#b91c1c", teal: "#0d9488", indigo: "#2563eb" };
 const DAY = 86400000;
 

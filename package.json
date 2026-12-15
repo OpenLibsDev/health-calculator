@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/health-calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Health calculators: BMI, ideal weight, body fat, calories, heart rate zones, WHO child growth, pregnancy and others, plus a food log and a weight diary. Pure functions, no network.",
   "type": "module",
   "main": "./src/health-calculator.js",
