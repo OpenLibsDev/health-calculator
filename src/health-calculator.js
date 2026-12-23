@@ -24,8 +24,8 @@
  * Devine / Robinson / Miller / Hamwi, Mosteller / DuBois, Tanaka, Karvonen,
  * Uth (VO2max), Epley / Brzycki, Widmark, Naegele. Estimates only.
  *
- * Bare imports (resolved by the page's import map): "@openlibsdev/image-forge" (named
- * colors for the color fields), "@openlibsdev/font-forge" (the site's text + font block,
+ * Bare imports (resolved by the page's import map): "image-forge" (named
+ * colors for the color fields), "font-forge" (the site's text + font block,
  * used for the title of the printed health card).
  *
  * License: MIT.
@@ -37,7 +37,7 @@
 import { listNamedColors, namedColorTexts, findNamedColor } from "@openlibsdev/image-forge";
 import { textFontData } from "@openlibsdev/font-forge";
 
-const APP = { name: "Health-Calculator", version: "1.0.1", created: "2026-11-13" };
+const APP = { name: "Health-Calculator", version: "1.1.0", created: "2026-11-13" };
 const COLOR = { blue: "#3b82f6", cyan: "#22d3ee", good: "#10b981", green: "#22c55e", warn: "#f59e0b", orange: "#f97316", bad: "#ef4444", dark: "#b91c1c", teal: "#0d9488", indigo: "#2563eb" };
 const DAY = 86400000;
 
@@ -89,6 +89,7 @@ function lbmBoer(p) { return p.sex === "male" ? 0.407 * p.weight + 0.267 * p.hei
 function maxHrTanaka(age) { return 208 - 0.7 * age; }
 function pickCat(value, cats) { for (let i = 0; i < cats.length; i++) if (value < cats[i][0]) return cats[i]; return cats[cats.length - 1]; }
 function okProfile(p, need) {
+    if ((need.indexOf("s") >= 0) && p.sex !== "male" && p.sex !== "female") return false;
     if ((need.indexOf("h") >= 0) && !(p.height >= 50 && p.height <= 260)) return false;
     if ((need.indexOf("w") >= 0) && !(p.weight >= 3 && p.weight <= 400)) return false;
     if ((need.indexOf("a") >= 0) && !(p.age >= 1 && p.age <= 120)) return false;
@@ -117,11 +118,11 @@ const numIn = function (key, def, o) { return Object.assign({ key: key, type: "n
 const MET_LIST = [["walk", 3.5], ["brisk", 5], ["run8", 8.3], ["run12", 11.8], ["bike", 7.5], ["swim", 8], ["strength", 6], ["hiit", 9], ["yoga", 3], ["rope", 12], ["football", 7], ["tennis", 7.3], ["housework", 3.3]];
 const CALCS = {
     bmi: { group: "body", icon: "speedometer2", inputs: [] },
-    fat: { group: "body", icon: "droplet-half", inputs: [numIn("neck", 38, { unit: "len" }), numIn("waist", 85, { unit: "len" }), numIn("hip", 95, { unit: "len", showIf: "female" })] },
+    fat: { group: "body", icon: "droplet-half", inputs: [numIn("neck", "", { unit: "len" }), numIn("waist", "", { unit: "len" }), numIn("hip", "", { unit: "len", showIf: "female" })] },
     ideal: { group: "body", icon: "bullseye", inputs: [] },
     lbm: { group: "body", icon: "person-arms-up", inputs: [] },
-    whr: { group: "body", icon: "rulers", inputs: [numIn("waist", 85, { unit: "len" }), numIn("hip", 98, { unit: "len" })] },
-    whtr: { group: "body", icon: "aspect-ratio", inputs: [numIn("waist", 85, { unit: "len" })] },
+    whr: { group: "body", icon: "rulers", inputs: [numIn("waist", "", { unit: "len" }), numIn("hip", "", { unit: "len" })] },
+    whtr: { group: "body", icon: "aspect-ratio", inputs: [numIn("waist", "", { unit: "len" })] },
     bsa: { group: "body", icon: "bounding-box", inputs: [] },
     cal: { group: "nutrition", icon: "fire", inputs: [sel("activity", ["1.2", "1.375", "1.55", "1.725", "1.9"], "1.55"), sel("goal", ["-0.2", "-0.1", "0", "0.1", "0.15"], "0"), sel("macros", ["30,30,40", "40,30,30", "25,20,55", "30,60,10"], "30,30,40")] },
     protein: { group: "nutrition", icon: "egg-fried", inputs: [sel("protGoal", ["0.8", "1.2", "1.6", "1.8", "1.4", "2.0"], "1.2")] },
@@ -129,30 +130,31 @@ const CALCS = {
     foodlog: { group: "nutrition", icon: "journal-check", tool: true, inputs: [] },
     bmrcompare: { group: "nutrition", icon: "calculator", inputs: [numIn("bodyFat", "", { min: 3, max: 60, step: 0.1, optional: true })] },
     water: { group: "nutrition", icon: "cup-straw", inputs: [sel("waterAct", ["0", "0.35", "0.7"], "0.35")] },
-    goal: { group: "nutrition", icon: "graph-down-arrow", inputs: [numIn("goalWeight", 65, { unit: "wt" }), sel("goalRate", ["0.25", "0.5", "0.75", "1"], "0.5")] },
-    hr: { group: "fitness", icon: "activity", inputs: [numIn("restHr", 60, { min: 30, max: 120, optional: true })] },
-    vo2: { group: "fitness", icon: "lungs", inputs: [numIn("restHr", 58, { min: 30, max: 120 })] },
-    met: { group: "fitness", icon: "person-walking", inputs: [sel("metAct", MET_LIST.map(function (m) { return m[0]; }), "run8"), numIn("minutes", 40, { min: 1 })] },
-    pace: { group: "fitness", icon: "stopwatch", inputs: [numIn("distance", 5, { min: 0.1, step: 0.01 }), numIn("hours", 0, { min: 0 }), numIn("mins", 25, { min: 0 }), numIn("secs", 0, { min: 0, max: 59 })] },
-    orm: { group: "fitness", icon: "trophy", inputs: [numIn("liftWeight", 80, { unit: "wt", min: 1 }), numIn("reps", 5, { min: 1, max: 15 })] },
-    bp: { group: "health", icon: "heart", inputs: [numIn("sys", 120, { min: 60, max: 260 }), numIn("dia", 80, { min: 30, max: 160 })] },
-    a1c: { group: "health", icon: "droplet", inputs: [numIn("a1c", 5.4, { min: 3, max: 20, step: 0.1 })] },
-    sleep: { group: "health", icon: "moon", inputs: [{ key: "wake", type: "time", def: "07:00" }] },
-    caffeine: { group: "health", icon: "cup-hot", inputs: [numIn("caffMg", 95, { min: 1 }), { key: "caffTime", type: "time", def: "15:00" }, { key: "bedTime", type: "time", def: "23:00" }] },
-    smoke: { group: "health", icon: "wind", inputs: [numIn("cigDay", 15, { min: 1 }), numIn("cigYears", 10, { min: 1 })] },
-    bac: { group: "health", icon: "droplet-fill", inputs: [numIn("drinks", 2, { min: 0, step: 0.5 }), sel("drinkSize", ["10", "14"], "10"), numIn("hoursSince", 2, { min: 0, step: 0.5 })] },
-    childbmi: { group: "kids", icon: "balloon", inputs: [sel("childSex", ["male", "female"], "male"), numIn("childYears", 10, { min: 5, max: 19 }), numIn("childMonths", 0, { min: 0, max: 11 }), numIn("childHeight", 138, { unit: "len" }), numIn("childWeight", 32, { unit: "wt" })] },
-    preg: { group: "women", icon: "calendar-heart", inputs: [{ key: "lmp", type: "date", defDays: -70 }] },
-    ovul: { group: "women", icon: "calendar-check", inputs: [{ key: "lmp", type: "date", defDays: -5 }, numIn("cycle", 28, { min: 20, max: 45 })] },
+    goal: { group: "nutrition", icon: "graph-down-arrow", inputs: [numIn("goalWeight", "", { unit: "wt" }), sel("goalRate", ["0.25", "0.5", "0.75", "1"], "0.5")] },
+    hr: { group: "fitness", icon: "activity", inputs: [numIn("restHr", "", { min: 30, max: 120, optional: true })] },
+    vo2: { group: "fitness", icon: "lungs", inputs: [numIn("restHr", "", { min: 30, max: 120 })] },
+    met: { group: "fitness", icon: "person-walking", inputs: [sel("metAct", MET_LIST.map(function (m) { return m[0]; }), "run8"), numIn("minutes", "", { min: 1 })] },
+    pace: { group: "fitness", icon: "stopwatch", inputs: [numIn("distance", "", { min: 0.1, step: 0.01 }), numIn("hours", "", { min: 0 }), numIn("mins", "", { min: 0 }), numIn("secs", "", { min: 0, max: 59 })] },
+    orm: { group: "fitness", icon: "trophy", inputs: [numIn("liftWeight", "", { unit: "wt", min: 1 }), numIn("reps", "", { min: 1, max: 15 })] },
+    bp: { group: "health", icon: "heart", inputs: [numIn("sys", "", { min: 60, max: 260 }), numIn("dia", "", { min: 30, max: 160 })] },
+    a1c: { group: "health", icon: "droplet", inputs: [numIn("a1c", "", { min: 3, max: 20, step: 0.1 })] },
+    sleep: { group: "health", icon: "moon", inputs: [{ key: "wake", type: "time", def: "" }] },
+    caffeine: { group: "health", icon: "cup-hot", inputs: [numIn("caffMg", "", { min: 1 }), { key: "caffTime", type: "time", def: "" }, { key: "bedTime", type: "time", def: "" }] },
+    smoke: { group: "health", icon: "wind", inputs: [numIn("cigDay", "", { min: 1 }), numIn("cigYears", "", { min: 1 })] },
+    bac: { group: "health", icon: "droplet-fill", inputs: [numIn("drinks", "", { min: 0, step: 0.5 }), sel("drinkSize", ["10", "14"], "10"), numIn("hoursSince", "", { min: 0, step: 0.5 })] },
+    childbmi: { group: "kids", icon: "balloon", inputs: [sel("childSex", ["male", "female"], "male"), numIn("childYears", "", { min: 5, max: 19 }), numIn("childMonths", "", { min: 0, max: 11 }), numIn("childHeight", "", { unit: "len" }), numIn("childWeight", "", { unit: "wt" })] },
+    preg: { group: "women", icon: "calendar-heart", inputs: [{ key: "lmp", type: "date", def: "" }] },
+    ovul: { group: "women", icon: "calendar-check", inputs: [{ key: "lmp", type: "date", def: "" }, numIn("cycle", "", { min: 20, max: 45 })] },
     diary: { group: "tools", icon: "journal-text", tool: true, inputs: [] }
 };
 const GROUPS = ["body", "nutrition", "fitness", "health", "kids", "women", "tools"];
 
-/* The value of one input for a calculator (defaults filled in). */
+/* The value of one input for a calculator before the person fills it in: a choice (select) has its usual option;
+   the person's own figures, dates and times start empty (nobody else's data is shown as theirs). */
 function inputDefaults(id) {
     const o = {};
     (CALCS[id] ? CALCS[id].inputs : []).forEach(function (f) {
-        o[f.key] = f.type === "date" ? isoDate(addDays(new Date(), f.defDays || 0)) : f.def;
+        o[f.key] = f.type === "date" && f.defDays != null ? isoDate(addDays(new Date(), f.defDays)) : f.def;
     });
     return o;
 }
@@ -170,8 +172,9 @@ const FORMULAS = {
         return r;
     },
     fat: function (p, v) {
-        if (!okProfile(p, "hwa")) return { warn: "warn.profile" };
+        if (!okProfile(p, "hwas")) return { warn: "warn.profile" };
         const neck = +v.neck, waist = +v.waist, hip = +v.hip;
+        if (!(neck > 0 && waist > 0)) return { warn: "warn.girths" };
         let navy;
         if (p.sex === "male") { if (!(waist - neck > 0)) return { warn: "warn.waistNeck" }; navy = 495 / (1.0324 - 0.19077 * Math.log10(waist - neck) + 0.15456 * Math.log10(p.height)) - 450; }
         else { if (!(waist + hip - neck > 0) || !(hip > 0)) return { warn: "warn.girths" }; navy = 495 / (1.29579 - 0.35004 * Math.log10(waist + hip - neck) + 0.22100 * Math.log10(p.height)) - 450; }
@@ -189,6 +192,7 @@ const FORMULAS = {
     },
     ideal: function (p) {
         if (!(p.height >= 100 && p.height <= 260) || !okProfile(p, "w")) return { warn: "warn.height100" };
+        if (!okProfile(p, "s")) return { warn: "warn.sex" };
         const io = (p.height - 152.4) / 2.54, m = p.sex === "male";
         const f = { Devine: (m ? 50 : 45.5) + 2.3 * io, Robinson: (m ? 52 : 49) + (m ? 1.9 : 1.7) * io, Miller: (m ? 56.2 : 53.1) + (m ? 1.41 : 1.36) * io, Hamwi: (m ? 48 : 45.5) + (m ? 2.7 : 2.2) * io };
         const names = Object.keys(f), avg = names.reduce(function (s, k) { return s + f[k]; }, 0) / names.length, h2 = Math.pow(p.height / 100, 2);
@@ -199,7 +203,7 @@ const FORMULAS = {
         };
     },
     lbm: function (p) {
-        if (!okProfile(p, "hw")) return { warn: "warn.profile" };
+        if (!okProfile(p, "hws")) return { warn: "warn.profile" };
         const lbm = lbmBoer(p), h = p.height / 100, ffmi = lbm / (h * h), nffmi = ffmi + 6.1 * (1.8 - h);
         const cats = p.sex === "male"
             ? [[18, "cat.ffmi.below", COLOR.blue], [20, "cat.ffmi.avg", COLOR.good], [22, "cat.ffmi.athletic", COLOR.green], [25, "cat.ffmi.excellent", COLOR.warn], [Infinity, "cat.ffmi.outstanding", COLOR.bad]]
@@ -211,6 +215,7 @@ const FORMULAS = {
     whr: function (p, v) {
         const wa = +v.waist, hip = +v.hip;
         if (!(wa >= 20 && hip >= 20)) return { warn: "warn.girths" };
+        if (!okProfile(p, "s")) return { warn: "warn.sex" };
         const r = wa / hip, m = p.sex === "male", th = m ? [0.9, 1.0] : [0.8, 0.85];   // WHO 2008: increased risk from 0.90 / 0.85
         const cur = r < th[0] ? ["", "cat.risk.low", COLOR.good] : (r < th[1] ? ["", "cat.risk.moderate", COLOR.warn] : ["", "cat.risk.high", COLOR.bad]);
         return { hero: { value: num(r, 2), color: cur[2] }, badge: { key: cur[1], color: cur[2] },
@@ -233,7 +238,7 @@ const FORMULAS = {
             tiles: [{ label: "tile.mosteller", value: num(most, 2), unit: "unit.m2" }, { label: "tile.dubois", value: num(dub, 2), unit: "unit.m2" }] };
     },
     cal: function (p, v) {
-        if (!okProfile(p, "hwa")) return { warn: "warn.profile" };
+        if (!okProfile(p, "hwas")) return { warn: "warn.profile" };
         const bmr = bmrMifflin(p), tdee = bmr * +v.activity, target = tdee * (1 + +v.goal);
         const m = String(v.macros).split(",").map(Number), prot = target * m[0] / 400, fat = target * m[1] / 900, carb = target * m[2] / 400;
         const r = { hero: { value: num(target, 0), unit: "unit.kcalDay", color: COLOR.teal }, sub: { key: "sub.dailyTarget" },
@@ -249,7 +254,7 @@ const FORMULAS = {
             tiles: [{ label: "tile.perMeal", value: num(total / 4, 0), unit: "unit.g" }, { label: "tile.kcalProtein", value: num(total * 4, 0), unit: "unit.kcal" }], foot: "foot.protein" };
     },
     bmrcompare: function (p, v) {
-        if (!okProfile(p, "hwa")) return { warn: "warn.profile" };
+        if (!okProfile(p, "hwas")) return { warn: "warn.profile" };
         const mif = bmrMifflin(p);
         const hb = p.sex === "male" ? 88.362 + 13.397 * p.weight + 4.799 * p.height - 5.677 * p.age : 447.593 + 9.247 * p.weight + 3.098 * p.height - 4.330 * p.age;
         const bf = +v.bodyFat; let katch = null, cunn = null;
@@ -286,6 +291,7 @@ const FORMULAS = {
     vo2: function (p, v) {
         const rest = +v.restHr;
         if (!okProfile(p, "a") || !(rest >= 30)) return { warn: "warn.ageRest" };
+        if (!okProfile(p, "s")) return { warn: "warn.sex" };
         const vo2 = 15.3 * (maxHrTanaka(p.age) / rest), m = p.sex === "male";
         const cur = pickCat(vo2, m ? [[35, "cat.vo2.low", COLOR.bad], [42, "cat.vo2.below", COLOR.warn], [46, "cat.vo2.avg", COLOR.green], [52, "cat.vo2.good", COLOR.good], [Infinity, "cat.vo2.excellent", COLOR.teal]]
             : [[28, "cat.vo2.low", COLOR.bad], [34, "cat.vo2.below", COLOR.warn], [38, "cat.vo2.avg", COLOR.green], [44, "cat.vo2.good", COLOR.good], [Infinity, "cat.vo2.excellent", COLOR.teal]]);
@@ -294,6 +300,7 @@ const FORMULAS = {
     met: function (p, v) {
         if (!okProfile(p, "w")) return { warn: "warn.weight" };
         const met = (MET_LIST.find(function (m) { return m[0] === v.metAct; }) || MET_LIST[2])[1], min = +v.minutes || 0;
+        if (!(min > 0)) return { warn: "warn.minutes" };
         const kcal = met * 3.5 * p.weight / 200 * min;
         return { hero: { value: num(kcal, 0), unit: "unit.kcal", color: COLOR.teal }, sub: { key: "sub.burned" },
             tiles: [{ label: "tile.perMin", value: num(min ? kcal / min : 0, 1), unit: "unit.kcal" }, { label: "tile.intensity", value: num(met, 1), unit: "unit.met" }] };
@@ -308,6 +315,7 @@ const FORMULAS = {
     orm: function (p, v) {
         const w = +v.liftWeight, reps = Math.max(1, Math.min(15, Math.round(+v.reps || 1)));   // Brzycki is not defined from 37 reps on
         if (!(w > 0)) return { warn: "warn.liftWeight" };
+        if (!(+v.reps >= 1)) return { warn: "warn.reps" };
         const orm = reps === 1 ? w : (w * (1 + reps / 30) + w * 36 / (37 - reps)) / 2;
         const pct = [[100, 1], [95, 2], [90, 4], [85, 6], [80, 8], [75, 10], [70, 12]];
         return { hero: { value: { kg: orm }, color: COLOR.teal }, sub: { key: "sub.orm" },
@@ -366,6 +374,8 @@ const FORMULAS = {
     },
     bac: function (p, v) {
         if (!okProfile(p, "w")) return { warn: "warn.weight" };
+        if (!okProfile(p, "s")) return { warn: "warn.sex" };
+        if (!(+v.drinks > 0)) return { warn: "warn.drinks" };
         const grams = (+v.drinks || 0) * (+v.drinkSize || 10), hrs = +v.hoursSince || 0, r = p.sex === "male" ? 0.68 : 0.55;
         // Widmark: g of alcohol per kg of body water ≈ per mille (g/L); elimination ~0.15 ‰ per hour
         const permille = Math.max(0, grams / (p.weight * r) - 0.15 * hrs);
@@ -377,6 +387,7 @@ const FORMULAS = {
     },
     childbmi: function (p, v) {
         const months = Math.round((+v.childYears || 0) * 12 + (+v.childMonths || 0)), h = +v.childHeight, w = +v.childWeight;
+        if (!(+v.childYears > 0) && !(h > 0) && !(w > 0)) return { warn: "warn.child" };
         if (months < 61 || months > 228) return { warn: "warn.childAge" };
         if (!(h >= 80 && w >= 8)) return { warn: "warn.childBody" };
         const bmi = w / Math.pow(h / 100, 2), lms = whoLMS(v.childSex, months), z = whoZ(bmi, lms[0], lms[1], lms[2]);
@@ -399,8 +410,9 @@ const FORMULAS = {
             tiles: [{ label: "tile.dueDate", value: { date: due } }, { label: "tile.daysLeft", value: num(Math.max(0, daysBetween(today, due)), 0), unit: "unit.days" }], foot: "foot.preg" };
     },
     ovul: function (p, v) {
-        const lmp = parseDate(v.lmp), cyc = Math.round(+v.cycle || 28);
+        const lmp = parseDate(v.lmp), cyc = Math.round(+v.cycle || 0);
         if (!lmp) return { warn: "warn.date" };
+        if (!cyc) return { warn: "warn.cycleEnter" };
         if (!(cyc >= 20 && cyc <= 45)) return { warn: "warn.cycle" };
         const ov = addDays(lmp, cyc - 14);
         return { hero: { value: { date: ov, short: true }, color: COLOR.teal }, sub: { key: "sub.ovulation" },
@@ -415,13 +427,14 @@ function compute(id, profile, values) {
 }
 function normalizeProfile(p) {
     p = p || {};
-    return { sex: p.sex === "female" ? "female" : "male", age: +p.age || 0, height: +p.height || 0, weight: +p.weight || 0 };
+    // sex: "male" | "female" | "" (not chosen yet: the person's own profile starts empty)
+    return { sex: p.sex === "female" || p.sex === "male" ? p.sex : "", age: +p.age || 0, height: +p.height || 0, weight: +p.weight || 0 };
 }
 
 /* The printable health card: the main figures for a profile (moderate activity). */
 function healthCard(profile) {
     const p = normalizeProfile(profile);
-    if (!okProfile(p, "hwa")) return null;
+    if (!okProfile(p, "hwas")) return null;
     const bmi = bmiOf(p), h2 = Math.pow(p.height / 100, 2), bmr = bmrMifflin(p), tdee = bmr * 1.55, lbm = lbmBoer(p), max = Math.round(maxHrTanaka(p.age));
     return {
         profile: p,
@@ -525,7 +538,7 @@ function foodLogCsv(log, custom) {
 /* ----- the whole work of the page (project file / autosave) ----- */
 const WORK_DEFAULTS = {
     calc: "bmi", units: "metric",
-    profile: { sex: "male", age: 30, height: 175, weight: 75 },
+    profile: { sex: "", age: 0, height: 0, weight: 0 },   // the person's own data, entered by them (or from their OS profile)
     values: {}, meal: [], foodlog: {}, custom: [], diary: [],
     card: { title: "", family: (textFontData.defaults && textFontData.defaults.family) || "", bold: true, italic: false, accent: "#0d9488" },
     waterEvery: 0

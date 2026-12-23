@@ -1,0 +1,137 @@
+<!--
+  health-calculator_tpl.html — the template of the health calculator: its blocks in App-Kit's frame
+  (app-kit/app-kit_tpl.html: the title bar, toolbar, heading, the "Settings" and "Result" cards, the windows).
+  health-calculator_ui.js puts it into the page; on the site the server renders the same markup (_inc/tpl.php).
+  Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (health-calculator.html) replaces the block here.
+-->
+
+<!-- the name of the open calculator (set by the interface) and the Copy button -->
+<template data-block="result-actions">
+  <span class="small text-secondary text-truncate" id="previewTitle"></span>
+  <button type="button" class="btn btn-sm btn-outline-secondary" id="copyBtn" data-i18n-title="btn.copy" title="Copy the result"><i class="bi bi-clipboard" aria-hidden="true"></i></button>
+</template>
+
+<template data-block="result">
+  <div id="result" aria-live="polite"></div>
+  <div class="hc-chart d-none" id="chartWrap"><canvas id="chart"></canvas></div>
+  <div id="hcStatus" class="alert py-2 px-3 small mt-3 mb-0 d-none" role="status"></div>
+
+</template>
+
+<template data-block="result-foot">
+  <div class="card-footer small text-secondary" id="resultFoot"></div>
+</template>
+
+<template data-block="settings">
+  <details class="ol-sec" id="inputsCard" open>
+    <summary><i class="bi bi-sliders" aria-hidden="true"></i><span id="inputsTitle"></span></summary>
+    <div class="ol-sec-body">
+      <div class="small text-secondary mb-3" id="inputsDesc"></div>
+      <div id="inputsBody"></div>
+
+    </div>
+  </details>
+  <details class="ol-sec" id="customCard" open>
+    <summary><i class="bi bi-basket" aria-hidden="true"></i><span data-i18n="cardCustom">Custom foods</span></summary>
+    <div class="ol-sec-body">
+      <div class="row g-2 align-items-end">
+        <div class="col-12"><label class="form-label small mb-1" for="cfName" data-i18n="cf.name">Name</label><input type="text" id="cfName" class="form-control" maxlength="60" autocomplete="off"></div>
+        <div class="col-3"><label class="form-label small mb-1" for="cfK" data-i18n="cf.kcal">kcal</label><input type="number" id="cfK" class="form-control" min="0" step="0.1" inputmode="decimal"></div>
+        <div class="col-3"><label class="form-label small mb-1" for="cfP" data-i18n="cf.p">Protein</label><input type="number" id="cfP" class="form-control" min="0" step="0.1" inputmode="decimal"></div>
+        <div class="col-3"><label class="form-label small mb-1" for="cfF" data-i18n="cf.f">Fat</label><input type="number" id="cfF" class="form-control" min="0" step="0.1" inputmode="decimal"></div>
+        <div class="col-3"><label class="form-label small mb-1" for="cfC" data-i18n="cf.c">Carbs</label><input type="number" id="cfC" class="form-control" min="0" step="0.1" inputmode="decimal"></div>
+        <div class="col-12"><button type="button" class="btn btn-outline-primary w-100" id="cfAddBtn"><i class="bi bi-plus-lg me-1"></i><span data-i18n="cf.add">Add custom food</span></button></div>
+      </div>
+      <div class="form-text mb-2" data-i18n="cf.hint">Values per 100 g.</div>
+      <div class="list-group" id="customList"></div>
+
+    </div>
+  </details>
+  <details class="ol-sec" id="profileCard" open>
+    <summary><i class="bi bi-person" aria-hidden="true"></i><span data-i18n="cardProfile">Profile</span></summary>
+    <div class="ol-sec-body">
+      <div class="row g-2 align-items-end">
+        <div class="col-12">
+          <div class="btn-group w-100" role="group">
+            <input type="radio" class="btn-check" name="sex" id="sexMale" autocomplete="off">
+            <label class="btn btn-outline-primary" for="sexMale"><i class="bi bi-gender-male me-1"></i><span data-i18n="sex.male">Male</span></label>
+            <input type="radio" class="btn-check" name="sex" id="sexFemale" autocomplete="off">
+            <label class="btn btn-outline-primary" for="sexFemale"><i class="bi bi-gender-female me-1"></i><span data-i18n="sex.female">Female</span></label>
+          </div>
+        </div>
+        <div class="col-4">
+          <label class="form-label small mb-1" for="pAge" data-i18n="p.age">Age</label>
+          <input type="number" id="pAge" class="form-control" min="1" max="120" inputmode="numeric">
+        </div>
+        <div class="col-4">
+          <label class="form-label small mb-1" for="pHeight"><span data-i18n="p.height">Height</span> (<span id="pHeightUnit"></span>)</label>
+          <input type="number" id="pHeight" class="form-control" step="0.1" inputmode="decimal">
+        </div>
+        <div class="col-4">
+          <label class="form-label small mb-1" for="pWeight"><span data-i18n="p.weight">Weight</span> (<span id="pWeightUnit"></span>)</label>
+          <input type="number" id="pWeight" class="form-control" step="0.1" inputmode="decimal">
+        </div>
+        <div class="col-12">
+          <div class="btn-group btn-group-sm w-100" role="group">
+            <input type="radio" class="btn-check" name="units" id="unitsMetric" autocomplete="off">
+            <label class="btn btn-outline-secondary" for="unitsMetric" data-i18n="units.metric">Metric (cm, kg)</label>
+            <input type="radio" class="btn-check" name="units" id="unitsImperial" autocomplete="off">
+            <label class="btn btn-outline-secondary" for="unitsImperial" data-i18n="units.imperial">Imperial (in, lb)</label>
+          </div>
+        </div>
+      </div>
+      <div class="form-text d-none" id="profileHint" data-i18n="hint.profileUnused">This calculator does not use the profile.</div>
+      <div class="form-text d-none" id="profileFromOs"><i class="bi bi-person-check me-1" aria-hidden="true"></i><span data-i18n="hint.profileFromOs">Filled in from your profile in OpenLibs OS.</span></div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i><span data-i18n="cardCalcs">Calculators</span></summary>
+    <div class="ol-sec-body">
+      <div class="input-group mb-2">
+        <span class="input-group-text"><i class="bi bi-search"></i></span>
+        <input type="search" id="calcSearch" class="form-control" data-i18n-ph="ph.search" autocomplete="off" placeholder="Search calculators…">
+      </div>
+      <div class="list-group hc-list overflow-auto" id="calcList"></div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-postcard-heart" aria-hidden="true"></i><span data-i18n="cardHealth">Health card</span></summary>
+    <div class="ol-sec-body">
+
+      <div id="cardTextFont"></div>
+      <div id="cardExtra">
+        <label class="form-label small mb-1" for="cardAccent" data-i18n="lbl.accent">Card accent color</label>
+        <input id="cardAccent" type="color" class="form-control form-control-color">
+        <button type="button" class="btn btn-outline-primary w-100 mt-2" id="cardPrintBtn"><i class="bi bi-printer me-1"></i><span data-i18n="btn.printCard">Print health card</span></button>
+      </div>
+
+    </div>
+  </details>
+</template>
+
+<template data-block="export-body">
+  <p class="text-secondary small" data-i18n="exportDesc">Print the health card, download the diary or the food log as CSV, the chart as PNG, or save everything as a project.</p>
+  <div id="exportMsg" class="alert alert-warning py-2 px-3 small d-none" role="status"></div>
+  <div class="d-grid gap-2">
+    <button type="button" class="btn btn-outline-primary text-start" id="printBtn"><i class="bi bi-printer me-2"></i><span data-i18n="btn.printCard">Print health card</span></button>
+    <button type="button" class="btn btn-outline-primary text-start" id="diaryCsvBtn"><i class="bi bi-filetype-csv me-2"></i><span data-i18n="btn.diaryCsv">Weight diary (.csv)</span></button>
+    <button type="button" class="btn btn-outline-primary text-start" id="foodCsvBtn"><i class="bi bi-filetype-csv me-2"></i><span data-i18n="btn.foodCsv">Food log (.csv)</span></button>
+    <button type="button" class="btn btn-outline-primary text-start" id="chartPngBtn"><i class="bi bi-filetype-png me-2"></i><span data-i18n="btn.chartPng">Chart (.png)</span></button>
+    <button type="button" class="btn btn-primary" id="exportSaveBtn" data-bs-dismiss="modal"><i class="bi bi-save me-1"></i><span data-i18n="exportSave">Save project (.json)</span></button>
+  </div>
+
+</template>
+
+<!-- messages; the print area (filled when printing) -->
+<template data-block="modals-extra">
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="waterToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-header"><i class="bi bi-cup-straw me-2 text-primary"></i><strong class="me-auto" data-i18n="water.title">Water</strong><button type="button" class="btn-close" data-bs-dismiss="toast"></button></div>
+      <div class="toast-body" id="waterToastBody"></div>
+    </div>
+  </div>
+
+  <div id="hcPrintArea" class="d-none"></div>
+</template>

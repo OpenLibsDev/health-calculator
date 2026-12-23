@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Lehen urratsak",
+   "Emaitza eskuinean dago (mugikorrean goian) eta idatzi ahala berriro kalkulatzen da; ezarpenak ezkerrean daude. Aukeratu kalkulagailu bat «Kalkulagailuak» txartelean, bete behin profila —sexua, adina, altuera eta pisua— eta gero aukeratutako kalkulagailuaren eremuak. Profila kalkulagailu guztietarako da, beraz aldatzean datuak gordetzen dira."
+  ],
+  [
+   "Kalkulagailu bat aurkitu",
+   "Kalkulagailuak taldekatuta daude: Gorputza, Elikadura, Sasoia, Osasuna, Haurrak, Emakumeen osasuna eta Egunkariak. Idatzi bilatzailean zerrenda izenaren edo deskribapenaren arabera iragazteko; Enter-ek lehena irekitzen du. Profilaren txartela argitu egiten da aukeratutako kalkulagailuak erabiltzen ez duenean (adibidez, tentsioa edo korrikaldiaren erritmoa)."
+  ],
+  [
+   "Unitateak",
+   "Profilaren azpian aldatu sistema metrikoaren (cm, kg) eta inperialaren (hazbeteak, liberak) artean. Eremu eta emaitza guztiek aukera jarraitzen dute, egunkaria eta osasun-txartela barne; datuak beti metrikoan gordetzen dira, beraz aldatzean ez da ezer galtzen."
+  ],
+  [
+   "Emaitza irakurri",
+   "Zenbaki handia emaitza nagusia da, kategoriaren arabera koloreztatua; txapak kategoria izendatzen du, eta koloretako eskalak atalaseen artean non zauden erakusten du. Lauzek lotutako balioak ematen dituzte, taulek formulak alderatzen dituzte, eta grafikoak makroak, kafeina denboran zehar edo zure pisua erakusten ditu. Abisuak horiz edo gorriz agertzen dira; adibidez, kaloria-helburua oinarrizko metabolismoa baino txikiagoa denean. Emaitzaren goiburuko kopiatzeko botoiak testu gisa kopiatzen du."
+  ],
+  [
+   "Otorduak, elikadura-egunkaria eta elikagai propioak",
+   "Otordu-sortzailean aukeratu elikagai bat, idatzi gramoak eta sakatu «Gehitu»; eskuinean kaloriak, proteinak, koipeak, karbohidratoak eta grafiko bat agertzen dira. Elikadura-egunkariak gauza bera egiten du dataren eta otorduaren arabera, eguna «Kaloriak eta makroak»-eko eguneko helburuarekin alderatzen du eta azken zazpi egunak erakusten ditu. Gehitu zure elikagaiak (100 g-ko balioak) «Elikagai propioak» txartelean; zerrendetan agertzen dira."
+  ],
+  [
+   "Pisu-egunkaria",
+   "Aukeratu «Pisu-egunkaria», idatzi data, pisua eta, nahi izanez gero, gerria eta oharra, eta sakatu «Gehitu sarrera» (sarrera bat data bakoitzeko; berriak zaharra ordezten du). Grafikoak joera erakusten du; lauzek aldaketa, asteko erritmoa, minimoa, maximoa eta oraingo GMI erakusten dituzte. CSV egunkari bat (data, pisua kg-tan, gerria cm-tan, oharra) «Inportatu»-rekin kargatzen da eta «Esportatu»-rekin deskargatzen."
+  ],
+  [
+   "Haurrak, haurdunaldia eta formulak",
+   "Haurren GMIak OMEren 2007ko hileroko taula ofizialak erabiltzen ditu 5–19 urteetarako eta z puntuazioa, pertzentila eta adin zehatzerako OMEren atalaseak erakusten ditu; haurraren sexua, adina, altuera eta pisua bertan idazten dira. Haurdunaldia eta obulazioa azken hilekoaren lehen egunetik zenbatzen dira (Naegeleren araua). Emaitza bakoitzak bere formula oinean aipatzen du: Mifflin–St Jeor energiarako, AEBetako Armadaren metodoa koipearako, Tanaka eta Karvonen pultsurako, ACC/AHA 2017 tentsiorako, Widmark odoleko alkoholerako (milako)."
+  ],
+  [
+   "Ur-oroigarriak eta osasun-txartela",
+   "«Ura» kalkulagailuan aukeratu zenbatean behin gogoratu: mezu bat agertzen da orrian irekita dagoen bitartean, eta sistemaren jakinarazpen bat baimentzen baduzu. «Osasun-txartela» txartelak izenburu bat (adibidez, zure izena) gunearen edozein letra-tipotan eta azentu-kolore bat ezartzen ditu; «Inprimatu osasun-txartela» aukerak datu nagusiak eta egunkariaren azken sarrerak orri batean inprimatzen ditu."
+  ],
+  [
+   "Esportatu, inportatu, desegin eta erregistroa",
+   "«Esportatu»-k osasun-txartela inprimatzen du, pisu- eta elikadura-egunkariak CSVn, grafikoa PNGn deskargatzen ditu edo dena proiektu gisa gordetzen du (.json). «Inportatu»-k proiektu bat edo egunkari-CSV bat kargatzen du; «Leheneratu gorde gabeko lana» botoiak nabigatzaile honetan automatikoki gordetakoa itzultzen du. Desegin eta Berregin (Ctrl+Z, Ctrl+Y) aldaketetan zehar mugitzen dira; Ctrl+S-k proiektua gordetzen du eta Ctrl+P-k txartela inprimatzen. Erregistroak ekintza guztiak zerrendatzen ditu. Emaitza guztiak kalkuluak dira eta ez dute medikua ordezten."
+  ]
+ ]
+}

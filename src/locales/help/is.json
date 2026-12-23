@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Fyrstu skref",
+   "Niðurstaðan er hægra megin (efst í síma) og reiknast upp á nýtt meðan þú skrifar; stillingarnar eru vinstra megin. Veldu reiknivél í spjaldinu „Reiknivélar“, fylltu einu sinni út prófílinn — kyn, aldur, hæð og þyngd — og síðan reiti valinnar reiknivélar. Prófíllinn er sameiginlegur öllum reiknivélum, svo gögnin haldast þegar skipt er."
+  ],
+  [
+   "Að finna reiknivél",
+   "Reiknivélarnar eru flokkaðar: Líkami, Næring, Form, Heilsa, Börn, Heilsa kvenna og Dagbækur. Skrifaðu í leitina til að sía listann eftir heiti eða lýsingu; Enter opnar fyrstu niðurstöðuna. Prófílspjaldið dofnar þegar valin reiknivél notar það ekki (t.d. blóðþrýstingur eða hlaupahraði)."
+  ],
+  [
+   "Einingar",
+   "Undir prófílnum skiptir þú milli metrakerfis (cm, kg) og bresks kerfis (tommur, pund). Allir reitir og niðurstöður fylgja valinu, líka dagbókin og heilsukortið; gögnin sjálf eru alltaf geymd í metrakerfi, svo ekkert tapast við að skipta."
+  ],
+  [
+   "Að lesa niðurstöðuna",
+   "Stóra talan er aðalniðurstaðan, lituð eftir flokki; merkið nefnir flokkinn og litaði kvarðinn sýnir hvar þú ert milli markanna. Reitir gefa tengd gildi, töflur bera saman formúlur og grafið sýnir næringarefni, koffín yfir tíma eða þyngd þína. Viðvaranir birtast gular eða rauðar — t.d. þegar hitaeiningamarkmiðið er undir grunnefnaskiptum. Afritunarhnappurinn í haus niðurstöðunnar afritar hana sem texta."
+  ],
+  [
+   "Máltíðir, matardagbók og eigin matvæli",
+   "Í máltíðasmiðnum velur þú matvæli, slærð inn grömm og ýtir á „Bæta við“; hægra megin birtast hitaeiningar, prótein, fita, kolvetni og graf. Matardagbókin gerir það sama eftir dagsetningu og máltíð, ber daginn saman við daglegt markmið úr „Hitaeiningum og næringarefnum“ og sýnir síðustu sjö daga. Bættu við eigin matvælum (gildi á 100 g) í spjaldinu „Eigin matvæli“; þau birtast í listunum."
+  ],
+  [
+   "Þyngdardagbók",
+   "Veldu „Þyngdardagbók“, sláðu inn dagsetningu, þyngd og að vild mittismál og athugasemd, og ýttu á „Bæta við færslu“ (ein færsla á dag — ný kemur í stað gamallar). Grafið sýnir þróunina; reitir sýna breytinguna, vikuhraða, lágmark, hámark og núverandi BMI. Dagbók í CSV (dagsetning, þyngd í kg, mitti í cm, athugasemd) er hlaðið inn með „Flytja inn“ og sótt með „Flytja út“."
+  ],
+  [
+   "Börn, meðganga og formúlurnar",
+   "BMI barna notar opinberar mánaðartöflur WHO 2007 fyrir 5–19 ára og sýnir z-gildi, hundraðshlutamark og WHO-mörk fyrir nákvæman aldur; kyn, aldur, hæð og þyngd barnsins eru slegin inn þar. Meðganga og egglos eru reiknuð frá fyrsta degi síðustu blæðinga (regla Naegele). Hver niðurstaða nefnir formúlu sína neðst: Mifflin–St Jeor fyrir orku, aðferð bandaríska sjóhersins fyrir fitu, Tanaka og Karvonen fyrir púls, ACC/AHA 2017 fyrir blóðþrýsting, Widmark fyrir áfengi í blóði (í prómillum)."
+  ],
+  [
+   "Vatnsáminningar og heilsukort",
+   "Í reiknivélinni „Vatn“ velur þú hve oft á að minna á: skilaboð birtast á síðunni meðan hún er opin, og kerfistilkynning ef þú leyfir það. Spjaldið „Heilsukort“ setur titil (t.d. nafnið þitt) með hvaða letri vefsins sem er og áherslulit; „Prenta heilsukort“ prentar helstu tölur og síðustu færslur dagbókarinnar á eina síðu."
+  ],
+  [
+   "Útflutningur, innflutningur, afturkalla og atvikaskrá",
+   "„Flytja út“ prentar heilsukortið, sækir þyngdar- og matardagbók sem CSV, grafið sem PNG eða vistar allt sem verkefni (.json). „Flytja inn“ hleður verkefni eða dagbókar-CSV; „Endurheimta óvistaða vinnu“ sækir það sem vistaðist sjálfkrafa í þessum vafra. Afturkalla og Endurtaka (Ctrl+Z, Ctrl+Y) fara um breytingarnar; Ctrl+S vistar verkefnið, Ctrl+P prentar kortið. Atvikaskráin listar hverja aðgerð. Allar niðurstöður eru áætlanir og koma ekki í stað læknis."
+  ]
+ ]
+}

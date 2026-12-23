@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Memulai",
+   "Hasil ada di kanan (di atas pada ponsel) dan dihitung ulang saat Anda mengetik; pengaturan ada di kiri. Pilih kalkulator di kartu \"Kalkulator\", isi profil sekali — jenis kelamin, usia, tinggi, dan berat — lalu kolom kalkulator yang dipilih. Profil dipakai bersama oleh semua kalkulator, jadi data tetap ada saat berpindah."
+  ],
+  [
+   "Mencari kalkulator",
+   "Kalkulator dikelompokkan: Tubuh, Gizi, Kebugaran, Kesehatan, Anak, Kesehatan wanita, dan Buku harian. Ketik di kotak pencarian untuk menyaring daftar menurut nama atau deskripsi; Enter membuka hasil pertama. Kartu profil memudar bila kalkulator yang dipilih tidak memakainya (misalnya tekanan darah atau kecepatan lari)."
+  ],
+  [
+   "Satuan",
+   "Di bawah profil, beralih antara metrik (cm, kg) dan imperial (inci, pon). Semua kolom dan hasil mengikuti pilihan, termasuk buku harian dan kartu kesehatan; data selalu disimpan dalam metrik, jadi beralih tidak menghilangkan apa pun."
+  ],
+  [
+   "Membaca hasil",
+   "Angka besar adalah hasil utama, diwarnai menurut kategorinya; lencana menyebut kategori, dan skala berwarna menunjukkan posisi Anda di antara ambang batas. Ubin memberi nilai terkait, tabel membandingkan rumus, dan grafik menampilkan makro, kafein dari waktu ke waktu, atau berat badan Anda. Peringatan muncul kuning atau merah — misalnya bila target kalori di bawah metabolisme basal. Tombol salin di kepala hasil menyalinnya sebagai teks."
+  ],
+  [
+   "Menu, buku harian makan, dan makanan sendiri",
+   "Di penyusun menu, pilih makanan, masukkan gram, lalu tekan \"Tambah\"; kalori, protein, lemak, karbohidrat, dan grafik muncul di kanan. Buku harian makan melakukan hal yang sama per tanggal dan waktu makan, membandingkan hari dengan target harian dari \"Kalori dan makro\", dan menampilkan tujuh hari terakhir. Tambahkan makanan sendiri (nilai per 100 g) di kartu \"Makanan sendiri\"; makanan itu muncul di daftar."
+  ],
+  [
+   "Buku harian berat badan",
+   "Pilih \"Buku harian berat badan\", masukkan tanggal, berat, dan bila mau lingkar pinggang serta catatan, lalu tekan \"Tambah catatan\" (satu catatan per tanggal — yang baru menggantikan yang lama). Grafik menunjukkan tren; ubin menunjukkan perubahan, laju mingguan, minimum, maksimum, dan IMT Anda sekarang. Buku harian CSV (tanggal, berat dalam kg, pinggang dalam cm, catatan) dimuat dengan \"Impor\" dan diunduh dengan \"Ekspor\"."
+  ],
+  [
+   "Anak, kehamilan, dan rumus",
+   "IMT anak memakai tabel bulanan resmi WHO 2007 untuk usia 5–19 tahun dan menampilkan skor z, persentil, serta ambang WHO untuk usia tepat; jenis kelamin, usia, tinggi, dan berat anak dimasukkan di sana. Kehamilan dan ovulasi dihitung dari hari pertama haid terakhir (aturan Naegele). Setiap hasil menyebut rumusnya di bagian bawah: Mifflin–St Jeor untuk energi, metode Angkatan Laut AS untuk lemak, Tanaka dan Karvonen untuk denyut, ACC/AHA 2017 untuk tekanan darah, Widmark untuk alkohol darah (dalam permil)."
+  ],
+  [
+   "Pengingat minum dan kartu kesehatan",
+   "Di kalkulator \"Air\", pilih seberapa sering diingatkan: pesan muncul di halaman selama terbuka, dan notifikasi sistem bila Anda mengizinkan. Kartu \"Kartu kesehatan\" menetapkan judul (misalnya nama Anda) dengan fon situs mana pun dan warna aksen; \"Cetak kartu kesehatan\" mencetak angka utama dan catatan terakhir buku harian di satu halaman."
+  ],
+  [
+   "Ekspor, impor, urungkan, dan jurnal",
+   "\"Ekspor\" mencetak kartu kesehatan, mengunduh buku harian berat dan makan sebagai CSV, grafik sebagai PNG, atau menyimpan semuanya sebagai proyek (.json). \"Impor\" memuat proyek atau CSV buku harian; \"Pulihkan pekerjaan yang belum disimpan\" mengembalikan apa yang tersimpan otomatis di peramban ini. Urungkan dan Ulangi (Ctrl+Z, Ctrl+Y) menelusuri perubahan; Ctrl+S menyimpan proyek, Ctrl+P mencetak kartu. Jurnal mencantumkan setiap tindakan. Semua hasil adalah perkiraan dan tidak menggantikan dokter."
+  ]
+ ]
+}

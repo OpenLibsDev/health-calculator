@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Začínáme",
+   "Výsledek je vpravo (na telefonu nahoře) a přepočítává se při psaní; nastavení je vlevo. Vyberte kalkulačku v kartě „Kalkulačky“, jednou vyplňte profil — pohlaví, věk, výšku a hmotnost — a pak pole zvolené kalkulačky. Profil je společný všem kalkulačkám, takže při přepnutí data zůstávají."
+  ],
+  [
+   "Hledání kalkulačky",
+   "Kalkulačky jsou seskupeny: Tělo, Výživa, Kondice, Zdraví, Děti, Zdraví žen a Deníky. Pište do vyhledávání pro filtrování seznamu podle názvu či popisu; Enter otevře první shodu. Karta profilu zbledne, když ji zvolená kalkulačka nepoužívá (např. tlak nebo běžecké tempo)."
+  ],
+  [
+   "Jednotky",
+   "Pod profilem přepínejte mezi metrickými (cm, kg) a imperiálními (palce, libry). Všechna pole a výsledky volbu následují, včetně deníku a zdravotní karty; data samotná se vždy ukládají metricky, takže přepínání nic neztratí."
+  ],
+  [
+   "Čtení výsledku",
+   "Velké číslo je hlavní výsledek obarvený podle kategorie; odznak kategorii pojmenuje a barevná stupnice ukazuje, kde jste mezi prahy. Dlaždice dávají související hodnoty, tabulky porovnávají vzorce a graf ukazuje makroživiny, kofein v čase nebo vaši hmotnost. Upozornění jsou žlutá nebo červená — např. když je kalorický cíl pod bazálním metabolismem. Tlačítko kopírování v záhlaví výsledku jej zkopíruje jako text."
+  ],
+  [
+   "Jídla, jídelníček a vlastní potraviny",
+   "V sestavovači jídla vyberte potravinu, zadejte gramy a stiskněte „Přidat“; vpravo se objeví kalorie, bílkoviny, tuky, sacharidy a graf. Jídelníček dělá totéž podle data a jídla, porovná den s denním cílem z „Kalorií a makroživin“ a ukáže posledních sedm dní. Vlastní potraviny (hodnoty na 100 g) přidáte v kartě „Vlastní potraviny“; objeví se v seznamech."
+  ],
+  [
+   "Deník hmotnosti",
+   "Zvolte „Deník hmotnosti“, zadejte datum, hmotnost a volitelně pas a poznámku a stiskněte „Přidat záznam“ (jeden záznam na datum — nový nahradí starý). Graf ukazuje trend; dlaždice ukazují změnu, týdenní tempo, minimum, maximum a aktuální BMI. Deník v CSV (datum, hmotnost v kg, pas v cm, poznámka) načtete přes „Import“ a stáhnete přes „Export“."
+  ],
+  [
+   "Děti, těhotenství a vzorce",
+   "BMI dětí používá oficiální měsíční tabulky WHO 2007 pro 5–19 let a ukazuje z-skóre, percentil a prahy WHO pro přesný věk; pohlaví, věk, výšku a hmotnost dítěte zadáte tam. Těhotenství a ovulace se počítají od prvního dne poslední menstruace (Naegeleho pravidlo). Každý výsledek uvádí svůj vzorec v patičce: Mifflin–St Jeor pro energii, metoda US Navy pro tuk, Tanaka a Karvonen pro tep, ACC/AHA 2017 pro tlak, Widmark pro alkohol v krvi (v promile)."
+  ],
+  [
+   "Připomínky pití a zdravotní karta",
+   "V kalkulačce „Voda“ zvolte, jak často připomínat: zpráva se objeví na stránce, dokud je otevřená, a systémové oznámení, pokud ho povolíte. Karta „Zdravotní karta“ nastaví titulek (např. vaše jméno) libovolným písmem webu a barvu zvýraznění; „Tisk zdravotní karty“ vytiskne hlavní údaje a poslední záznamy deníku na jednu stránku."
+  ],
+  [
+   "Export, import, zpět a žurnál",
+   "„Export“ vytiskne zdravotní kartu, stáhne deník hmotnosti a jídelníček v CSV, graf v PNG nebo vše uloží jako projekt (.json). „Import“ načte projekt nebo CSV deníku; „Obnovit neuloženou práci“ vrátí, co se automaticky uložilo v tomto prohlížeči. Zpět a Znovu (Ctrl+Z, Ctrl+Y) procházejí změny; Ctrl+S uloží projekt, Ctrl+P vytiskne kartu. Žurnál vypisuje každou akci. Všechny výsledky jsou odhady a nenahrazují lékaře."
+  ]
+ ]
+}

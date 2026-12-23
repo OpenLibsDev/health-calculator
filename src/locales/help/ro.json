@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primii pași",
+   "Rezultatul este în dreapta (sus pe telefon) și se recalculează pe măsură ce scrieți; setările sunt în stânga. Alegeți un calculator în cardul „Calculatoare”, completați o dată profilul — sex, vârstă, înălțime și greutate — apoi câmpurile calculatorului ales. Profilul este comun tuturor calculatoarelor, așa că datele rămân la schimbare."
+  ],
+  [
+   "Găsirea unui calculator",
+   "Calculatoarele sunt grupate: Corp, Nutriție, Fitness, Sănătate, Copii, Sănătatea femeii și Jurnale. Tastați în căutare pentru a filtra lista după nume sau descriere; Enter deschide primul rezultat. Cardul profilului devine estompat când calculatorul ales nu îl folosește (de exemplu tensiunea sau ritmul de alergare)."
+  ],
+  [
+   "Unități",
+   "Comutați sub profil între sistemul metric (cm, kg) și imperial (inchi, livre). Toate câmpurile și rezultatele urmează alegerea, inclusiv jurnalul și fișa de sănătate; datele sunt păstrate mereu în metric, deci comutarea nu pierde nimic."
+  ],
+  [
+   "Citirea rezultatului",
+   "Numărul mare este rezultatul principal, colorat după categorie; insigna numește categoria, iar scala colorată arată unde vă aflați între praguri. Plăcile dau valorile asociate, tabelele compară formulele, iar graficul arată macronutrienții, cofeina în timp sau greutatea. Avertismentele apar cu galben sau roșu — de exemplu când ținta calorică este sub metabolismul bazal. Butonul de copiere din antetul rezultatului îl copiază ca text."
+  ],
+  [
+   "Mese, jurnal alimentar și alimente proprii",
+   "În constructorul de mese, alegeți un aliment, introduceți gramele și apăsați „Adaugă”; în dreapta apar caloriile, proteinele, grăsimile, carbohidrații și un grafic. Jurnalul alimentar face același lucru pe dată și masă, compară ziua cu ținta zilnică din „Calorii și macronutrienți” și arată ultimele șapte zile. Adăugați alimente proprii (valori la 100 g) în cardul „Alimente proprii”; ele apar în liste."
+  ],
+  [
+   "Jurnalul greutății",
+   "Alegeți „Jurnalul greutății”, introduceți data, greutatea și opțional talia și o notă, apoi apăsați „Adaugă intrare” (o intrare pe dată — una nouă o înlocuiește pe cea veche). Graficul arată tendința; plăcile arată schimbarea, ritmul săptămânal, minimul, maximul și IMC-ul actual. Un jurnal CSV (dată, greutate în kg, talie în cm, notă) se încarcă cu „Importă” și se descarcă cu „Exportă”."
+  ],
+  [
+   "Copii, sarcină și formule",
+   "IMC-ul la copii folosește tabelele lunare oficiale OMS 2007 pentru 5–19 ani și arată scorul z, percentila și pragurile OMS pentru vârsta exactă; sexul, vârsta, înălțimea și greutatea copilului se introduc acolo. Sarcina și ovulația se calculează de la prima zi a ultimei menstruații (regula lui Naegele). Fiecare rezultat își numește formula în subsol: Mifflin–St Jeor pentru energie, metoda US Navy pentru grăsime, Tanaka și Karvonen pentru puls, ACC/AHA 2017 pentru tensiune, Widmark pentru alcoolemie (la mie)."
+  ],
+  [
+   "Mementouri pentru apă și fișa de sănătate",
+   "În calculatorul „Apă”, alegeți cât de des să fiți amintit: un mesaj apare pe pagină cât timp este deschisă și o notificare de sistem dacă o permiteți. Cardul „Fișă de sănătate” stabilește un titlu (de exemplu numele dvs.) cu orice font al site-ului și o culoare de accent; „Tipărește fișa de sănătate” tipărește principalele valori și ultimele intrări din jurnal pe o pagină."
+  ],
+  [
+   "Export, import, anulare și jurnal de acțiuni",
+   "„Exportă” tipărește fișa de sănătate, descarcă jurnalul greutății și cel alimentar în CSV, graficul în PNG sau salvează totul ca proiect (.json). „Importă” încarcă un proiect sau un CSV de jurnal; „Restaurează lucrul nesalvat” aduce înapoi ce s-a salvat automat în acest browser. Anulare și Refacere (Ctrl+Z, Ctrl+Y) parcurg modificările; Ctrl+S salvează proiectul, Ctrl+P tipărește fișa. Jurnalul listează fiecare acțiune. Toate rezultatele sunt estimări și nu înlocuiesc un medic."
+  ]
+ ]
+}

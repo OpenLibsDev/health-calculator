@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Fillimi",
+   "Rezultati është djathtas (lart në telefon) dhe rillogaritet ndërsa shkruani; cilësimet janë majtas. Zgjidhni një llogaritës te karta «Llogaritësit», plotësoni një herë profilin — gjininë, moshën, gjatësinë dhe peshën — e pastaj fushat e llogaritësit të zgjedhur. Profili është i përbashkët për të gjithë llogaritësit, ndaj kur ndërroni të dhënat mbeten."
+  ],
+  [
+   "Gjetja e një llogaritësi",
+   "Llogaritësit janë të grupuar: Trupi, Ushqyerja, Fitnesi, Shëndeti, Fëmijët, Shëndeti i gruas dhe Ditarët. Shkruani në kërkim për të filtruar listën sipas emrit ose përshkrimit; Enter hap të parin. Karta e profilit zbehet kur llogaritësi i zgjedhur nuk e përdor (p.sh. presioni ose ritmi i vrapit)."
+  ],
+  [
+   "Njësitë",
+   "Nën profil ndërroni mes metrikes (cm, kg) dhe imperiales (inç, paund). Të gjitha fushat dhe rezultatet ndjekin zgjedhjen, përfshirë ditarin dhe kartën e shëndetit; të dhënat ruhen gjithmonë në metrikë, ndaj ndërrimi nuk humb asgjë."
+  ],
+  [
+   "Leximi i rezultatit",
+   "Numri i madh është rezultati kryesor, i ngjyrosur sipas kategorisë; distinktivi emërton kategorinë dhe shkalla me ngjyra tregon ku jeni midis pragjeve. Pllakat japin vlera të lidhura, tabelat krahasojnë formulat dhe grafiku tregon makrot, kafeinën në kohë ose peshën tuaj. Paralajmërimet shfaqen në të verdhë ose të kuqe — p.sh. kur objektivi kalorik është nën metabolizmin bazal. Butoni i kopjimit në kokën e rezultatit e kopjon si tekst."
+  ],
+  [
+   "Vaktet, ditari i ushqimit dhe ushqimet vetjake",
+   "Te ndërtuesi i vaktit zgjidhni një ushqim, shkruani gramët dhe shtypni «Shto»; djathtas shfaqen kaloritë, proteinat, yndyrat, karbohidratet dhe një grafik. Ditari i ushqimit bën të njëjtën gjë sipas datës dhe vaktit, e krahason ditën me objektivin ditor nga «Kaloritë dhe makrot» dhe tregon shtatë ditët e fundit. Shtoni ushqimet tuaja (vlera për 100 g) te karta «Ushqimet vetjake»; ato shfaqen në lista."
+  ],
+  [
+   "Ditari i peshës",
+   "Zgjidhni «Ditari i peshës», shkruani datën, peshën dhe sipas dëshirës belin dhe një shënim, dhe shtypni «Shto regjistrim» (një regjistrim për datë — i riu zëvendëson të vjetrin). Grafiku tregon prirjen; pllakat tregojnë ndryshimin, ritmin javor, minimumin, maksimumin dhe IMT-në aktuale. Një ditar CSV (data, pesha në kg, beli në cm, shënimi) ngarkohet me «Importo» dhe shkarkohet me «Eksporto»."
+  ],
+  [
+   "Fëmijët, shtatzënia dhe formulat",
+   "IMT i fëmijëve përdor tabelat zyrtare mujore të OBSH-së 2007 për moshat 5–19 vjeç dhe tregon pikën z, përqindëshin dhe pragjet e OBSH-së për moshën e saktë; gjinia, mosha, gjatësia dhe pesha e fëmijës shkruhen aty. Shtatzënia dhe ovulacioni numërohen nga dita e parë e menstruacioneve të fundit (rregulli i Naegele-s). Çdo rezultat përmend formulën e vet në fund: Mifflin–St Jeor për energjinë, metoda US Navy për yndyrën, Tanaka dhe Karvonen për pulsin, ACC/AHA 2017 për presionin, Widmark për alkoolin në gjak (në promil)."
+  ],
+  [
+   "Kujtesat për ujë dhe karta e shëndetit",
+   "Te llogaritësi «Uji» zgjidhni sa shpesh t'ju kujtohet: shfaqet një mesazh në faqe sa kohë është e hapur, dhe një njoftim sistemi nëse e lejoni. Karta «Karta e shëndetit» vendos një titull (p.sh. emrin tuaj) me çdo shkronjë të faqes dhe një ngjyrë theksi; «Shtyp kartën e shëndetit» shtyp shifrat kryesore dhe regjistrimet e fundit të ditarit në një faqe."
+  ],
+  [
+   "Eksporti, importi, zhbërja dhe regjistri",
+   "«Eksporto» shtyp kartën e shëndetit, shkarkon ditarin e peshës dhe të ushqimit në CSV, grafikun në PNG ose ruan gjithçka si projekt (.json). «Importo» ngarkon një projekt ose një CSV ditari; «Rikthe punën e paruajtur» sjell atë që u ruajt automatikisht në këtë shfletues. Zhbëj dhe Ribëj (Ctrl+Z, Ctrl+Y) kalojnë nëpër ndryshime; Ctrl+S ruan projektin, Ctrl+P shtyp kartën. Regjistri liston çdo veprim. Të gjitha rezultatet janë vlerësime dhe nuk zëvendësojnë mjekun."
+  ]
+ ]
+}

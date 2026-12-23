@@ -1,0 +1,29 @@
+/* health-calculator — only what Bootstrap has no class for. */
+.hc-list { max-height: 320px; }
+.hc-hero { font-size: clamp(2.5rem, 7vw, 3.75rem); }
+.hc-scale { height: 12px; overflow: visible; }
+.hc-scale > div:first-child { border-start-start-radius: 999px; border-end-start-radius: 999px; }
+.hc-scale > div:nth-last-child(2) { border-start-end-radius: 999px; border-end-end-radius: 999px; }
+.hc-marker { position: absolute; top: -5px; width: 6px; height: 22px; margin-inline-start: -3px; background: var(--bs-body-color); border: 2px solid var(--bs-body-bg); border-radius: 3px; }
+.hc-dot { width: 12px; height: 12px; display: inline-block; }
+.hc-chart { position: relative; height: 260px; }
+/* printing: only the health card */
+@media print {
+  body > *:not(#hcPrintArea) { display: none !important; }
+  #hcPrintArea { display: block !important; background: #fff; color: #000; }
+  .hc-card { max-width: 180mm; margin: 0 auto; font: 11pt/1.45 system-ui, sans-serif; }
+  .hc-card-head { border-bottom: 3px solid var(--hc-accent, #0d9488); padding-bottom: 4mm; margin-bottom: 4mm; }
+  .hc-card-title { font-size: 22pt; color: var(--hc-accent, #0d9488); }
+  .hc-card-sub { color: #555; }
+  .hc-card-h { font-weight: 700; margin: 5mm 0 2mm; color: var(--hc-accent, #0d9488); }
+  .hc-card-table { width: 100%; border-collapse: collapse; }
+  .hc-card-table td { padding: 1.5mm 2mm; border-bottom: 1px solid #ddd; }
+  .hc-card-table td:last-child { text-align: end; font-weight: 600; }
+  .hc-card-foot { margin-top: 6mm; font-size: 9pt; color: #666; }
+  @page { margin: 14mm; }
+}
+.hc-ticks { height: 1.5em; }
+
+/* the big result in its category color: a darker shade on the light theme, so it reads on white */
+#heroValue { color: var(--hc-hero-light, inherit); }
+[data-bs-theme="dark"] #heroValue { color: var(--hc-hero-dark, inherit); }

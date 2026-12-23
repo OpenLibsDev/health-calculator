@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primers passos",
+   "El resultat és a la dreta (a dalt en un mòbil) i es recalcula mentre escriviu; la configuració és a l'esquerra. Trieu una calculadora a la targeta «Calculadores», ompliu un cop el perfil —sexe, edat, alçada i pes— i després els camps de la calculadora triada. El perfil és comú a totes les calculadores, així que en canviar es conserven les dades."
+  ],
+  [
+   "Trobar una calculadora",
+   "Les calculadores estan agrupades: Cos, Nutrició, Exercici, Salut, Infants, Salut de la dona i Diaris. Escriviu al cercador per filtrar la llista per nom o descripció; Retorn obre la primera coincidència. La targeta del perfil s'atenua quan la calculadora triada no la fa servir (per exemple, la pressió o el ritme de cursa)."
+  ],
+  [
+   "Unitats",
+   "Canvieu sota el perfil entre mètric (cm, kg) i imperial (polzades, lliures). Tots els camps i resultats segueixen l'elecció, inclosos el diari i la targeta de salut; les dades es desen sempre en mètric, de manera que canviar no perd res."
+  ],
+  [
+   "Llegir el resultat",
+   "El número gran és el resultat principal, acolorit segons la categoria; la insígnia anomena la categoria i l'escala de colors mostra on sou entre els llindars. Les rajoles donen valors relacionats, les taules comparen fórmules i el gràfic mostra els macros, la cafeïna en el temps o el vostre pes. Els avisos apareixen en groc o vermell; per exemple, quan l'objectiu calòric és inferior al metabolisme basal. El botó de copiar de la capçalera del resultat el copia com a text."
+  ],
+  [
+   "Àpats, diari d'àpats i aliments propis",
+   "Al creador d'àpats, trieu un aliment, introduïu els grams i premeu «Afegeix»; a la dreta apareixen calories, proteïnes, greixos, hidrats i un gràfic. El diari d'àpats fa el mateix per data i àpat, compara el dia amb l'objectiu diari de «Calories i macros» i mostra els darrers set dies. Afegiu aliments propis (valors per 100 g) a la targeta «Aliments propis»; apareixen a les llistes."
+  ],
+  [
+   "Diari de pes",
+   "Trieu «Diari de pes», introduïu la data, el pes i, opcionalment, la cintura i una nota, i premeu «Afegeix entrada» (una entrada per data: una de nova substitueix l'anterior). El gràfic mostra la tendència; les rajoles mostren el canvi, el ritme setmanal, el mínim, el màxim i l'IMC actual. Un diari en CSV (data, pes en kg, cintura en cm, nota) es carrega amb «Importa» i es baixa amb «Exporta»."
+  ],
+  [
+   "Infants, embaràs i fórmules",
+   "L'IMC infantil fa servir les taules mensuals oficials de l'OMS 2007 per a 5–19 anys i mostra la puntuació z, el percentil i els llindars de l'OMS per a l'edat exacta; el sexe, l'edat, l'alçada i el pes de l'infant s'introdueixen allà mateix. L'embaràs i l'ovulació es compten des del primer dia de l'última regla (regla de Naegele). Cada resultat indica la fórmula al peu: Mifflin–St Jeor per a l'energia, mètode de la Marina dels EUA per al greix, Tanaka i Karvonen per al pols, ACC/AHA 2017 per a la pressió, Widmark per a l'alcohol en sang (en per mil)."
+  ],
+  [
+   "Recordatoris d'aigua i targeta de salut",
+   "A la calculadora «Aigua», trieu cada quant recordar-ho: apareix un missatge a la pàgina mentre és oberta, i una notificació del sistema si ho permeteu. La targeta «Targeta de salut» defineix un títol (per exemple, el vostre nom) en qualsevol tipus de lletra del lloc i un color d'accent; «Imprimeix la targeta de salut» imprimeix les xifres principals i les darreres entrades del diari en una pàgina."
+  ],
+  [
+   "Exportar, importar, desfer i registre",
+   "«Exporta» imprimeix la targeta de salut, baixa el diari de pes i el d'àpats en CSV, el gràfic en PNG o desa-ho tot com a projecte (.json). «Importa» carrega un projecte o un CSV de diari; «Restaura la feina no desada» recupera el que s'ha desat automàticament en aquest navegador. Desfés i Refés (Ctrl+Z, Ctrl+Y) recorren els canvis; Ctrl+S desa el projecte i Ctrl+P imprimeix la targeta. El registre llista cada acció. Tots els resultats són estimacions i no substitueixen un metge."
+  ]
+ ]
+}

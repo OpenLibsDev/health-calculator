@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Premiers pas",
+   "Le résultat est à droite (en haut sur un téléphone) et se recalcule pendant la saisie ; les réglages sont à gauche. Choisissez un calculateur dans la carte « Calculateurs », remplissez une fois votre profil — sexe, âge, taille et poids — puis les champs du calculateur choisi. Le profil est commun à tous les calculateurs : vos données restent en changeant de calculateur."
+  ],
+  [
+   "Trouver un calculateur",
+   "Les calculateurs sont groupés : Corps, Nutrition, Forme, Santé, Enfants, Santé des femmes et Journaux. Tapez dans le champ de recherche pour filtrer la liste par nom ou description ; Entrée ouvre le premier résultat. La carte du profil pâlit quand le calculateur choisi ne l'utilise pas (par exemple la tension ou l'allure de course)."
+  ],
+  [
+   "Unités",
+   "Basculez sous le profil entre le système métrique (cm, kg) et impérial (pouces, livres). Tous les champs et résultats suivent ce choix, y compris le journal et la fiche santé ; les données elles-mêmes sont toujours gardées en métrique, rien ne se perd en basculant."
+  ],
+  [
+   "Lire le résultat",
+   "Le grand nombre est le résultat principal, coloré selon sa catégorie ; le badge nomme la catégorie et l'échelle colorée montre où vous vous situez entre les seuils. Les tuiles donnent les valeurs liées, les tableaux comparent les formules et le graphique montre les macros, la caféine dans le temps ou votre poids. Les avertissements apparaissent en jaune ou en rouge — par exemple quand l'objectif calorique est inférieur à votre métabolisme de base. Le bouton de copie dans l'en-tête du résultat le copie en texte."
+  ],
+  [
+   "Repas, journal alimentaire et aliments personnels",
+   "Dans le composeur de repas, choisissez un aliment, saisissez les grammes et appuyez sur « Ajouter » ; les calories, protéines, lipides, glucides et un graphique apparaissent à droite. Le journal alimentaire fait de même par date et par repas, compare la journée à votre objectif quotidien de « Calories et macros » et montre les sept derniers jours. Ajoutez vos propres aliments (valeurs pour 100 g) dans la carte « Aliments personnels » ; ils apparaissent dans les listes."
+  ],
+  [
+   "Journal de poids",
+   "Choisissez « Journal de poids », saisissez la date, le poids et éventuellement le tour de taille et une note, puis appuyez sur « Ajouter l'entrée » (une entrée par date — une nouvelle remplace l'ancienne). Le graphique montre la tendance ; les tuiles montrent la variation, le rythme hebdomadaire, le minimum, le maximum et votre IMC actuel. Un journal CSV (date, poids en kg, taille en cm, note) se charge avec « Importer » et se télécharge avec « Exporter »."
+  ],
+  [
+   "Enfants, grossesse et formules",
+   "L'IMC de l'enfant utilise les tables mensuelles officielles OMS 2007 pour 5–19 ans et affiche le score z, le percentile et les seuils OMS pour l'âge exact ; le sexe, l'âge, la taille et le poids de l'enfant se saisissent au même endroit. Grossesse et ovulation se comptent à partir du premier jour des dernières règles (règle de Naegele). Chaque résultat cite sa formule en pied : Mifflin–St Jeor pour l'énergie, méthode US Navy pour la masse grasse, Tanaka et Karvonen pour le pouls, ACC/AHA 2017 pour la tension, Widmark pour l'alcoolémie (en pour mille)."
+  ],
+  [
+   "Rappels d'eau et fiche santé",
+   "Dans le calculateur « Eau », choisissez la fréquence des rappels : un message apparaît sur la page tant qu'elle est ouverte, et une notification système si vous l'autorisez. La carte « Fiche santé » définit un titre (par exemple votre nom) dans n'importe quelle police du site et une couleur d'accent ; « Imprimer la fiche santé » imprime vos principaux chiffres et les dernières entrées du journal sur une page."
+  ],
+  [
+   "Exporter, importer, annuler et journal",
+   "« Exporter » imprime la fiche santé, télécharge le journal de poids et le journal alimentaire en CSV, le graphique en PNG, ou enregistre tout comme projet (.json). « Importer » charge un projet ou un CSV de journal ; « Restaurer le travail non enregistré » y récupère ce qui a été enregistré automatiquement dans ce navigateur. Annuler et Rétablir (Ctrl+Z, Ctrl+Y) parcourent les modifications ; Ctrl+S enregistre le projet, Ctrl+P imprime la fiche. Le journal liste chaque action. Tous les résultats sont des estimations et ne remplacent pas un médecin."
+  ]
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/health-calculator",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Health calculators: BMI, ideal weight, body fat, calories, heart rate zones, WHO child growth, pregnancy and others, plus a food log and a weight diary. Pure functions, no network.",
   "type": "module",
   "main": "./src/health-calculator.js",
@@ -10,11 +10,19 @@
     ".": {
       "types": "./index.d.ts",
       "import": "./src/health-calculator.js"
-    }
+    },
+    "./ui": {
+      "types": "./ui.d.ts",
+      "import": "./src/health-calculator_ui.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
   },
   "files": [
     "src",
+    "demo",
     "index.d.ts",
+    "ui.d.ts",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
@@ -26,12 +34,17 @@
     "openlibs",
     "esm",
     "browser",
+    "bootstrap",
+    "i18n",
     "health",
     "calculator"
   ],
   "license": "MIT",
-  "author": "OpenLibsDev",
-  "homepage": "https://openlibs.dev/en/app/health-calculator/",
+  "author": {
+    "name": "OpenLibs",
+    "url": "https://openlibs.dev"
+  },
+  "homepage": "https://openlibs.dev/en/lib/health-calculator/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/OpenLibsDev/health-calculator.git"
@@ -40,7 +53,23 @@
     "url": "https://github.com/OpenLibsDev/health-calculator/issues"
   },
   "dependencies": {
-    "@openlibsdev/font-forge": "^1.0.1",
-    "@openlibsdev/image-forge": "^1.0.0"
+    "@openlibsdev/font-forge": "^1.1.0",
+    "@openlibsdev/image-forge": "^1.1.0"
+  },
+  "peerDependencies": {
+    "@openlibsdev/app-kit": "^1.0.0",
+    "bootstrap": "^5.3.0",
+    "chart.js": "^4.4.1"
+  },
+  "peerDependenciesMeta": {
+    "@openlibsdev/app-kit": {
+      "optional": true
+    },
+    "bootstrap": {
+      "optional": true
+    },
+    "chart.js": {
+      "optional": true
+    }
   }
 }

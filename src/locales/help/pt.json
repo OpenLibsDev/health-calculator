@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primeiros passos",
+   "O resultado está à direita (em cima num telemóvel) e é recalculado enquanto escreve; as definições estão à esquerda. Escolha uma calculadora no cartão «Calculadoras», preencha uma vez o perfil — sexo, idade, altura e peso — e depois os campos da calculadora escolhida. O perfil é comum a todas as calculadoras, por isso os dados mantêm-se ao mudar."
+  ],
+  [
+   "Encontrar uma calculadora",
+   "As calculadoras estão agrupadas: Corpo, Nutrição, Exercício, Saúde, Crianças, Saúde da mulher e Diários. Escreva na pesquisa para filtrar a lista por nome ou descrição; Enter abre a primeira. O cartão do perfil fica esbatido quando a calculadora escolhida não o usa (por exemplo, tensão ou ritmo de corrida)."
+  ],
+  [
+   "Unidades",
+   "Mude sob o perfil entre métrico (cm, kg) e imperial (polegadas, libras). Todos os campos e resultados seguem a escolha, incluindo o diário e o cartão de saúde; os dados ficam sempre em métrico, por isso mudar não perde nada."
+  ],
+  [
+   "Ler o resultado",
+   "O número grande é o resultado principal, colorido pela categoria; o distintivo nomeia a categoria e a escala colorida mostra onde está entre os limiares. Os mosaicos dão valores relacionados, as tabelas comparam fórmulas e o gráfico mostra macros, cafeína ao longo do tempo ou o seu peso. Os avisos aparecem a amarelo ou vermelho — por exemplo, quando a meta calórica é inferior ao metabolismo basal. O botão de copiar no cabeçalho do resultado copia-o como texto."
+  ],
+  [
+   "Refeições, diário alimentar e alimentos próprios",
+   "No construtor de refeições, escolha um alimento, introduza os gramas e prima «Adicionar»; à direita surgem calorias, proteínas, gorduras, hidratos e um gráfico. O diário alimentar faz o mesmo por data e refeição, compara o dia com a meta diária de «Calorias e macros» e mostra os últimos sete dias. Adicione alimentos próprios (valores por 100 g) no cartão «Alimentos próprios»; aparecem nas listas."
+  ],
+  [
+   "Diário de peso",
+   "Escolha «Diário de peso», introduza data, peso e, opcionalmente, cintura e nota, e prima «Adicionar registo» (um registo por data — um novo substitui o antigo). O gráfico mostra a tendência; os mosaicos mostram a variação, o ritmo semanal, o mínimo, o máximo e o IMC atual. Um diário em CSV (data, peso em kg, cintura em cm, nota) carrega-se com «Importar» e descarrega-se com «Exportar»."
+  ],
+  [
+   "Crianças, gravidez e fórmulas",
+   "O IMC infantil usa as tabelas mensais oficiais da OMS 2007 para 5–19 anos e mostra o escore z, o percentil e os limiares da OMS para a idade exata; o sexo, a idade, a altura e o peso da criança introduzem-se aí. Gravidez e ovulação contam-se a partir do primeiro dia da última menstruação (regra de Naegele). Cada resultado indica a sua fórmula no rodapé: Mifflin–St Jeor para energia, método da Marinha dos EUA para gordura, Tanaka e Karvonen para o pulso, ACC/AHA 2017 para a tensão, Widmark para o álcool no sangue (em por mil)."
+  ],
+  [
+   "Lembretes de água e cartão de saúde",
+   "Na calculadora «Água», escolha de quanto em quanto tempo lembrar: aparece uma mensagem na página enquanto estiver aberta, e uma notificação do sistema se o permitir. O cartão «Cartão de saúde» define um título (por exemplo, o seu nome) em qualquer tipo de letra do site e uma cor de destaque; «Imprimir cartão de saúde» imprime os principais valores e os últimos registos do diário numa página."
+  ],
+  [
+   "Exportar, importar, anular e registo",
+   "«Exportar» imprime o cartão de saúde, descarrega o diário de peso e o alimentar em CSV, o gráfico em PNG ou guarda tudo como projeto (.json). «Importar» carrega um projeto ou um CSV de diário; «Restaurar trabalho não guardado» recupera o que foi guardado automaticamente neste navegador. Anular e Refazer (Ctrl+Z, Ctrl+Y) percorrem as alterações; Ctrl+S guarda o projeto e Ctrl+P imprime o cartão. O registo lista todas as ações. Todos os resultados são estimativas e não substituem um médico."
+  ]
+ ]
+}

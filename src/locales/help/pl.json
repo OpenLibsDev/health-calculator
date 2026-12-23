@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pierwsze kroki",
+   "Wynik jest po prawej (na telefonie u góry) i przelicza się podczas pisania; ustawienia są po lewej. Wybierz kalkulator w karcie „Kalkulatory”, raz wypełnij profil — płeć, wiek, wzrost i wagę — a potem pola wybranego kalkulatora. Profil jest wspólny dla wszystkich kalkulatorów, więc przy zmianie dane zostają."
+  ],
+  [
+   "Wyszukiwanie kalkulatora",
+   "Kalkulatory są pogrupowane: Ciało, Odżywianie, Forma, Zdrowie, Dzieci, Zdrowie kobiet i Dzienniki. Pisz w polu wyszukiwania, aby filtrować listę po nazwie lub opisie; Enter otwiera pierwszy wynik. Karta profilu blednie, gdy wybrany kalkulator jej nie używa (np. ciśnienie lub tempo biegu)."
+  ],
+  [
+   "Jednostki",
+   "Pod profilem przełączaj między metrycznymi (cm, kg) a imperialnymi (cale, funty). Wszystkie pola i wyniki stosują wybór, także dziennik i karta zdrowia; same dane są zawsze przechowywane metrycznie, więc przełączanie niczego nie gubi."
+  ],
+  [
+   "Odczyt wyniku",
+   "Duża liczba to główny wynik, zabarwiony według kategorii; plakietka nazywa kategorię, a kolorowa skala pokazuje, gdzie jesteś między progami. Kafelki podają powiązane wartości, tabele porównują wzory, a wykres pokazuje makroskładniki, kofeinę w czasie lub twoją wagę. Ostrzeżenia są żółte lub czerwone — np. gdy cel kaloryczny jest niższy niż podstawowa przemiana materii. Przycisk kopiowania w nagłówku wyniku kopiuje go jako tekst."
+  ],
+  [
+   "Posiłki, dziennik żywienia i własne produkty",
+   "W kreatorze posiłku wybierz produkt, wpisz gramy i naciśnij „Dodaj”; po prawej pojawią się kalorie, białko, tłuszcz, węglowodany i wykres. Dziennik żywienia robi to samo według daty i posiłku, porównuje dzień z dziennym celem z „Kalorii i makroskładników” i pokazuje ostatnie siedem dni. Własne produkty (wartości na 100 g) dodasz w karcie „Własne produkty”; pojawią się na listach."
+  ],
+  [
+   "Dziennik wagi",
+   "Wybierz „Dziennik wagi”, wpisz datę, wagę i opcjonalnie talię oraz notatkę, i naciśnij „Dodaj wpis” (jeden wpis na datę — nowy zastępuje stary). Wykres pokazuje trend; kafelki pokazują zmianę, tempo tygodniowe, minimum, maksimum i obecne BMI. Dziennik w CSV (data, waga w kg, talia w cm, notatka) wczytasz przez „Import” i pobierzesz przez „Eksport”."
+  ],
+  [
+   "Dzieci, ciąża i wzory",
+   "BMI dziecka korzysta z oficjalnych miesięcznych tabel WHO 2007 dla wieku 5–19 lat i pokazuje wynik z, centyl i progi WHO dla dokładnego wieku; płeć, wiek, wzrost i wagę dziecka wpisuje się tam. Ciąża i owulacja liczone są od pierwszego dnia ostatniej miesiączki (reguła Naegelego). Każdy wynik podaje swój wzór w stopce: Mifflin–St Jeor dla energii, metoda US Navy dla tłuszczu, Tanaka i Karvonen dla tętna, ACC/AHA 2017 dla ciśnienia, Widmark dla alkoholu we krwi (w promilach)."
+  ],
+  [
+   "Przypomnienia o wodzie i karta zdrowia",
+   "W kalkulatorze „Woda” wybierz, jak często przypominać: komunikat pojawia się na stronie, gdy jest otwarta, i jako powiadomienie systemowe, jeśli na nie pozwolisz. Karta „Karta zdrowia” ustala tytuł (np. twoje imię) dowolną czcionką serwisu i kolor akcentu; „Drukuj kartę zdrowia” drukuje główne wartości i ostatnie wpisy dziennika na jednej stronie."
+  ],
+  [
+   "Eksport, import, cofanie i dziennik zdarzeń",
+   "„Eksport” drukuje kartę zdrowia, pobiera dziennik wagi i żywienia w CSV, wykres w PNG lub zapisuje wszystko jako projekt (.json). „Import” wczytuje projekt lub CSV dziennika; „Przywróć niezapisaną pracę” odzyskuje to, co zapisało się automatycznie w tej przeglądarce. Cofnij i Ponów (Ctrl+Z, Ctrl+Y) przechodzą po zmianach; Ctrl+S zapisuje projekt, Ctrl+P drukuje kartę. Dziennik zdarzeń wymienia każdą czynność. Wszystkie wyniki są szacunkami i nie zastępują lekarza."
+  ]
+ ]
+}

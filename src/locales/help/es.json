@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primeros pasos",
+   "El resultado está a la derecha (arriba en un móvil) y se recalcula mientras escribe; los ajustes están a la izquierda. Elija una calculadora en la tarjeta «Calculadoras», rellene una vez su perfil —sexo, edad, altura y peso— y luego los campos de la calculadora elegida. El perfil es común a todas las calculadoras, así que al cambiar se conservan sus datos."
+  ],
+  [
+   "Buscar una calculadora",
+   "Las calculadoras están agrupadas: Cuerpo, Nutrición, Ejercicio, Salud, Niños, Salud femenina y Diarios. Escriba en el buscador para filtrar la lista por nombre o descripción; Intro abre la primera coincidencia. La tarjeta del perfil se atenúa cuando la calculadora elegida no la usa (por ejemplo, la presión o el ritmo de carrera)."
+  ],
+  [
+   "Unidades",
+   "Cambie bajo el perfil entre el sistema métrico (cm, kg) y el imperial (pulgadas, libras). Todos los campos y resultados siguen la elección, incluidos el diario y la tarjeta de salud; los datos se guardan siempre en métrico, así que cambiar no pierde nada."
+  ],
+  [
+   "Leer el resultado",
+   "El número grande es el resultado principal, coloreado según su categoría; la insignia nombra la categoría y la escala de colores muestra dónde está entre los umbrales. Los mosaicos dan valores relacionados, las tablas comparan fórmulas y el gráfico muestra los macros, la cafeína en el tiempo o su peso. Las advertencias aparecen en amarillo o rojo; por ejemplo, cuando el objetivo calórico es menor que su metabolismo basal. El botón de copiar en la cabecera del resultado lo copia como texto."
+  ],
+  [
+   "Comidas, diario de comidas y alimentos propios",
+   "En el creador de comidas, elija un alimento, introduzca los gramos y pulse «Añadir»; a la derecha aparecen las calorías, proteínas, grasas, carbohidratos y un gráfico. El diario de comidas hace lo mismo por fecha y comida, compara el día con su objetivo diario de «Calorías y macros» y muestra los últimos siete días. Añada sus propios alimentos (valores por 100 g) en la tarjeta «Alimentos propios»; aparecen en las listas."
+  ],
+  [
+   "Diario de peso",
+   "Elija «Diario de peso», introduzca la fecha, el peso y opcionalmente la cintura y una nota, y pulse «Añadir entrada» (una entrada por fecha: una nueva sustituye a la anterior). El gráfico muestra la tendencia; los mosaicos muestran el cambio, el ritmo semanal, el mínimo, el máximo y su IMC actual. Un diario en CSV (fecha, peso en kg, cintura en cm, nota) se carga con «Importar» y se descarga con «Exportar»."
+  ],
+  [
+   "Niños, embarazo y fórmulas",
+   "El IMC infantil usa las tablas mensuales oficiales de la OMS 2007 para 5–19 años y muestra la puntuación z, el percentil y los umbrales de la OMS para la edad exacta; el sexo, la edad, la altura y el peso del niño se introducen allí mismo. El embarazo y la ovulación se cuentan desde el primer día de la última regla (regla de Naegele). Cada resultado nombra su fórmula al pie: Mifflin–St Jeor para la energía, el método de la Marina de EE. UU. para la grasa, Tanaka y Karvonen para el pulso, ACC/AHA 2017 para la presión, Widmark para el alcohol en sangre (en por mil)."
+  ],
+  [
+   "Recordatorios de agua y tarjeta de salud",
+   "En la calculadora «Agua», elija cada cuánto recordar: aparece un mensaje en la página mientras esté abierta, y una notificación del sistema si lo permite. La tarjeta «Tarjeta de salud» fija un título (por ejemplo, su nombre) en cualquier fuente del sitio y un color de acento; «Imprimir tarjeta de salud» imprime sus cifras principales y las últimas entradas del diario en una página."
+  ],
+  [
+   "Exportar, importar, deshacer y registro",
+   "«Exportar» imprime la tarjeta de salud, descarga el diario de peso y el de comidas en CSV, el gráfico en PNG o guarda todo como proyecto (.json). «Importar» carga un proyecto o un CSV de diario; «Restaurar el trabajo no guardado» recupera lo guardado automáticamente en este navegador. Deshacer y Rehacer (Ctrl+Z, Ctrl+Y) recorren los cambios; Ctrl+S guarda el proyecto y Ctrl+P imprime la tarjeta. El registro lista cada acción. Todos los resultados son estimaciones y no sustituyen a un médico."
+  ]
+ ]
+}

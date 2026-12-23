@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Prvi koraci",
+   "Rezultat je desno (na mobitelu gore) i preračunava se dok tipkate; postavke su lijevo. Odaberite kalkulator u kartici „Kalkulatori”, jednom ispunite profil — spol, dob, visinu i težinu — a zatim polja odabranog kalkulatora. Profil je zajednički svim kalkulatorima, pa se pri promjeni podaci zadržavaju."
+  ],
+  [
+   "Pronalaženje kalkulatora",
+   "Kalkulatori su grupirani: Tijelo, Prehrana, Kondicija, Zdravlje, Djeca, Zdravlje žena i Dnevnici. Tipkajte u tražilicu da filtrirate popis po nazivu ili opisu; Enter otvara prvi rezultat. Kartica profila izblijedi kada je odabrani kalkulator ne koristi (npr. tlak ili tempo trčanja)."
+  ],
+  [
+   "Jedinice",
+   "Ispod profila prebacujte između metričkih (cm, kg) i imperijalnih (inči, funte) jedinica. Sva polja i rezultati slijede odabir, uključujući dnevnik i kartu zdravlja; podaci se uvijek čuvaju metrički, pa prebacivanje ništa ne gubi."
+  ],
+  [
+   "Čitanje rezultata",
+   "Veliki broj je glavni rezultat, obojen prema kategoriji; značka imenuje kategoriju, a obojena ljestvica pokazuje gdje ste između pragova. Pločice daju povezane vrijednosti, tablice uspoređuju formule, a grafikon prikazuje makronutrijente, kofein kroz vrijeme ili vašu težinu. Upozorenja su žuta ili crvena — npr. kada je kalorijski cilj ispod bazalnog metabolizma. Gumb za kopiranje u zaglavlju rezultata kopira ga kao tekst."
+  ],
+  [
+   "Obroci, dnevnik prehrane i vlastite namirnice",
+   "U slagaču obroka odaberite namirnicu, upišite grame i pritisnite „Dodaj”; desno se pojave kalorije, proteini, masti, ugljikohidrati i grafikon. Dnevnik prehrane radi isto po datumu i obroku, uspoređuje dan s dnevnim ciljem iz „Kalorija i makronutrijenata” i prikazuje zadnjih sedam dana. Vlastite namirnice (vrijednosti na 100 g) dodajte u kartici „Vlastite namirnice”; pojavljuju se na popisima."
+  ],
+  [
+   "Dnevnik težine",
+   "Odaberite „Dnevnik težine”, upišite datum, težinu i po želji struk i bilješku te pritisnite „Dodaj unos” (jedan unos po datumu — novi zamjenjuje stari). Grafikon prikazuje trend; pločice prikazuju promjenu, tjedni tempo, minimum, maksimum i trenutni ITM. Dnevnik u CSV-u (datum, težina u kg, struk u cm, bilješka) učitava se kroz „Uvoz” i preuzima kroz „Izvoz”."
+  ],
+  [
+   "Djeca, trudnoća i formule",
+   "ITM djece koristi službene mjesečne tablice SZO 2007 za dob 5–19 godina i prikazuje z-vrijednost, percentil i pragove SZO za točnu dob; spol, dob, visina i težina djeteta upisuju se ondje. Trudnoća i ovulacija računaju se od prvog dana posljednje menstruacije (Naegeleovo pravilo). Svaki rezultat navodi svoju formulu u podnožju: Mifflin–St Jeor za energiju, metoda US Navy za mast, Tanaka i Karvonen za puls, ACC/AHA 2017 za tlak, Widmark za alkohol u krvi (u promilima)."
+  ],
+  [
+   "Podsjetnici na vodu i karta zdravlja",
+   "U kalkulatoru „Voda” odaberite koliko često podsjećati: poruka se pojavljuje na stranici dok je otvorena, a i kao obavijest sustava ako je dopustite. Kartica „Karta zdravlja” postavlja naslov (npr. vaše ime) bilo kojim fontom stranice i boju naglaska; „Ispiši kartu zdravlja” ispisuje glavne vrijednosti i zadnje unose dnevnika na jednoj stranici."
+  ],
+  [
+   "Izvoz, uvoz, poništavanje i zapisnik",
+   "„Izvoz” ispisuje kartu zdravlja, preuzima dnevnik težine i prehrane u CSV-u, grafikon u PNG-u ili sve sprema kao projekt (.json). „Uvoz” učitava projekt ili CSV dnevnika; „Vrati nespremljeni rad” vraća ono što se automatski spremilo u ovom pregledniku. Poništi i Ponovi (Ctrl+Z, Ctrl+Y) prolaze kroz promjene; Ctrl+S sprema projekt, Ctrl+P ispisuje kartu. Zapisnik navodi svaku radnju. Svi rezultati su procjene i ne zamjenjuju liječnika."
+  ]
+ ]
+}

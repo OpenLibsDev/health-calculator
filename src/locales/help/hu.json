@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Első lépések",
+   "Az eredmény jobb oldalt van (telefonon felül), és gépelés közben újraszámolódik; a beállítások bal oldalt vannak. Válasszon kalkulátort a „Kalkulátorok” kártyán, egyszer töltse ki a profilt — nem, életkor, magasság és testsúly —, majd a választott kalkulátor mezőit. A profil minden kalkulátorhoz közös, így váltáskor az adatok megmaradnak."
+  ],
+  [
+   "Kalkulátor keresése",
+   "A kalkulátorok csoportosítva vannak: Test, Táplálkozás, Edzés, Egészség, Gyermekek, Női egészség és Naplók. Írjon a keresőbe a lista név vagy leírás szerinti szűréséhez; az Enter megnyitja az első találatot. A profilkártya elhalványul, ha a választott kalkulátor nem használja (például vérnyomás vagy futótempó)."
+  ],
+  [
+   "Mértékegységek",
+   "A profil alatt váltson metrikus (cm, kg) és angolszász (hüvelyk, font) között. Minden mező és eredmény követi a választást, a naplót és az egészségkártyát is; az adatok mindig metrikusan tárolódnak, így a váltás semmit sem veszít."
+  ],
+  [
+   "Az eredmény olvasása",
+   "A nagy szám a fő eredmény, kategóriája szerint színezve; a jelvény megnevezi a kategóriát, a színes skála pedig mutatja, hol tart a küszöbök között. A csempék kapcsolódó értékeket adnak, a táblázatok képleteket hasonlítanak össze, a grafikon a makrókat, a koffeint időben vagy a testsúlyát mutatja. A figyelmeztetések sárgák vagy pirosak — például ha a kalóriacél az alapanyagcsere alatt van. Az eredmény fejlécében lévő másolás gomb szövegként másolja."
+  ],
+  [
+   "Étkezések, étkezési napló és saját ételek",
+   "Az étkezés-összeállítóban válasszon ételt, írja be a grammot, és nyomja meg a „Hozzáadás” gombot; jobb oldalt megjelenik a kalória, fehérje, zsír, szénhidrát és egy grafikon. Az étkezési napló ugyanezt teszi dátum és étkezés szerint, összeveti a napot a „Kalória és makrók” napi céljával, és mutatja az utolsó hét napot. Saját ételeket (100 g-ra vetített értékek) a „Saját ételek” kártyán adhat hozzá; megjelennek a listákban."
+  ],
+  [
+   "Testsúlynapló",
+   "Válassza a „Testsúlynapló” elemet, írja be a dátumot, a testsúlyt és igény szerint a derékbőséget és egy megjegyzést, majd nyomja meg a „Bejegyzés hozzáadása” gombot (dátumonként egy bejegyzés — az új felülírja a régit). A grafikon a trendet mutatja; a csempék a változást, a heti ütemet, a minimumot, a maximumot és a jelenlegi BMI-t. Egy CSV-napló (dátum, testsúly kg-ban, derék cm-ben, megjegyzés) az „Importálás” gombbal tölthető be és az „Exportálás” gombbal tölthető le."
+  ],
+  [
+   "Gyermekek, terhesség és a képletek",
+   "A gyermek-BMI a WHO 2007 hivatalos havi táblázatait használja 5–19 éves korra, és mutatja a z-értéket, a percentilist és a pontos életkorhoz tartozó WHO-küszöböket; a gyermek nemét, korát, magasságát és súlyát ott kell megadni. A terhesség és az ovuláció az utolsó menstruáció első napjától számít (Naegele-szabály). Minden eredmény a láblécben megnevezi a képletét: Mifflin–St Jeor az energiához, US Navy-módszer a testzsírhoz, Tanaka és Karvonen a pulzushoz, ACC/AHA 2017 a vérnyomáshoz, Widmark a véralkoholhoz (ezrelékben)."
+  ],
+  [
+   "Vízemlékeztetők és egészségkártya",
+   "A „Víz” kalkulátorban válassza ki, milyen gyakran emlékeztessen: üzenet jelenik meg az oldalon, amíg nyitva van, és rendszerértesítés is, ha engedélyezi. Az „Egészségkártya” kártya címet (például a nevét) állít be az oldal bármely betűtípusával és egy kiemelőszínt; az „Egészségkártya nyomtatása” egy oldalra nyomtatja a fő értékeket és a napló utolsó bejegyzéseit."
+  ],
+  [
+   "Exportálás, importálás, visszavonás és napló",
+   "Az „Exportálás” kinyomtatja az egészségkártyát, letölti a testsúly- és étkezési naplót CSV-ben, a grafikont PNG-ben, vagy mindent projektként ment (.json). Az „Importálás” betölt egy projektet vagy napló-CSV-t; a „Nem mentett munka visszaállítása” visszahozza, amit ez a böngésző automatikusan mentett. A Visszavonás és Újra (Ctrl+Z, Ctrl+Y) végiglépked a változásokon; a Ctrl+S menti a projektet, a Ctrl+P kinyomtatja a kártyát. A műveleti napló minden lépést felsorol. Minden eredmény becslés, és nem helyettesíti az orvost."
+  ]
+ ]
+}

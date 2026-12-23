@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Başlarken",
+   "Sonuç sağda (telefonda üstte) ve siz yazarken yeniden hesaplanır; ayarlar soldadır. \"Hesaplayıcılar\" kartından bir hesaplayıcı seçin, profilinizi bir kez doldurun — cinsiyet, yaş, boy ve kilo — sonra seçili hesaplayıcının alanlarını. Profil tüm hesaplayıcılar için ortaktır, bu yüzden geçiş yapınca verileriniz kalır."
+  ],
+  [
+   "Hesaplayıcı bulma",
+   "Hesaplayıcılar gruplanmıştır: Vücut, Beslenme, Fitness, Sağlık, Çocuklar, Kadın sağlığı ve Günlükler. Listeyi ada veya açıklamaya göre süzmek için arama kutusuna yazın; Enter ilk eşleşmeyi açar. Seçili hesaplayıcı profili kullanmıyorsa profil kartı soluklaşır (örneğin tansiyon veya koşu temposu)."
+  ],
+  [
+   "Birimler",
+   "Profilin altında metrik (cm, kg) ile imperyal (inç, pound) arasında geçiş yapın. Günlük ve sağlık kartı dahil tüm alanlar ve sonuçlar seçimi izler; verinin kendisi her zaman metrik saklanır, bu yüzden geçiş hiçbir şey kaybettirmez."
+  ],
+  [
+   "Sonucu okuma",
+   "Büyük sayı, kategorisine göre renklendirilmiş ana sonuçtur; rozet kategoriyi adlandırır, renkli ölçek de eşikler arasında nerede olduğunuzu gösterir. Kutucuklar ilgili değerleri verir, tablolar formülleri karşılaştırır, grafik ise makroları, zaman içinde kafeini veya kilonuzu gösterir. Uyarılar sarı veya kırmızı görünür — örneğin kalori hedefi bazal metabolizmanızın altındaysa. Sonuç başlığındaki kopyala düğmesi onu metin olarak kopyalar."
+  ],
+  [
+   "Öğünler, beslenme günlüğü ve özel besinler",
+   "Öğün oluşturucuda bir besin seçin, gramı girin ve \"Ekle\"ye basın; sağda kalori, protein, yağ, karbonhidrat ve bir grafik görünür. Beslenme günlüğü aynısını tarih ve öğüne göre yapar, günü \"Kalori ve makrolar\"daki günlük hedefle karşılaştırır ve son yedi günü gösterir. Kendi besinlerinizi (100 g başına değerler) \"Özel besinler\" kartında ekleyin; listelerde görünürler."
+  ],
+  [
+   "Kilo günlüğü",
+   "\"Kilo günlüğü\"nü seçin, tarihi, kiloyu ve isterseniz bel ölçüsünü ve bir notu girin, \"Kayıt ekle\"ye basın (tarih başına bir kayıt — yenisi eskisinin yerine geçer). Grafik eğilimi gösterir; kutucuklar değişimi, haftalık hızı, en düşük, en yüksek değeri ve şimdiki VKİ'nizi gösterir. CSV günlüğü (tarih, kg cinsinden kilo, cm cinsinden bel, not) \"İçe aktar\" ile yüklenir ve \"Dışa aktar\" ile indirilir."
+  ],
+  [
+   "Çocuklar, gebelik ve formüller",
+   "Çocuk VKİ, 5–19 yaş için DSÖ 2007'nin resmî aylık tablolarını kullanır ve tam yaş için z-skorunu, persentili ve DSÖ eşiklerini gösterir; çocuğun cinsiyeti, yaşı, boyu ve kilosu orada girilir. Gebelik ve yumurtlama son adetin ilk gününden hesaplanır (Naegele kuralı). Her sonuç formülünü alt bilgide belirtir: enerji için Mifflin–St Jeor, yağ için ABD Donanması yöntemi, nabız için Tanaka ve Karvonen, tansiyon için ACC/AHA 2017, kandaki alkol için Widmark (binde)."
+  ],
+  [
+   "Su hatırlatıcıları ve sağlık kartı",
+   "\"Su\" hesaplayıcısında ne sıklıkla hatırlatılacağını seçin: sayfa açıkken bir mesaj görünür, izin verirseniz bir sistem bildirimi de. \"Sağlık kartı\" kartı, sitenin herhangi bir yazı tipinde bir başlık (örneğin adınız) ve bir vurgu rengi belirler; \"Sağlık kartını yazdır\" ana değerlerinizi ve günlüğün son kayıtlarını tek sayfaya yazdırır."
+  ],
+  [
+   "Dışa aktarma, içe aktarma, geri alma ve kayıt",
+   "\"Dışa aktar\" sağlık kartını yazdırır, kilo ve beslenme günlüklerini CSV, grafiği PNG olarak indirir ya da her şeyi proje (.json) olarak kaydeder. \"İçe aktar\" bir projeyi veya günlük CSV'sini yükler; oradaki \"Kaydedilmemiş çalışmayı geri yükle\" bu tarayıcıda otomatik kaydedileni geri getirir. Geri al ve Yinele (Ctrl+Z, Ctrl+Y) değişiklikler arasında gezer; Ctrl+S projeyi kaydeder, Ctrl+P kartı yazdırır. Kayıt her işlemi listeler. Tüm sonuçlar tahmindir ve doktorun yerini tutmaz."
+  ]
+ ]
+}

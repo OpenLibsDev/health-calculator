@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Erste Schritte",
+   "Das Ergebnis steht rechts (auf dem Handy oben) und wird beim Tippen neu berechnet; die Einstellungen sind links. Wählen Sie einen Rechner in der Karte „Rechner“, füllen Sie einmal Ihr Profil aus – Geschlecht, Alter, Größe und Gewicht – und dann die Felder des gewählten Rechners. Das Profil gilt für alle Rechner, beim Wechseln bleiben Ihre Daten also erhalten."
+  ],
+  [
+   "Einen Rechner finden",
+   "Die Rechner sind gruppiert: Körper, Ernährung, Fitness, Gesundheit, Kinder, Frauengesundheit und Tagebücher. Tippen Sie ins Suchfeld, um die Liste nach Name oder Beschreibung zu filtern; Enter öffnet den ersten Treffer. Die Profilkarte wird blass, wenn der gewählte Rechner sie nicht nutzt (z. B. Blutdruck oder Lauftempo)."
+  ],
+  [
+   "Einheiten",
+   "Wechseln Sie unter dem Profil zwischen metrisch (cm, kg) und imperial (Zoll, Pfund). Alle Felder und Ergebnisse folgen der Wahl, auch das Tagebuch und die Gesundheitskarte; die Daten selbst werden immer metrisch gespeichert, beim Hin- und Herschalten geht also nichts verloren."
+  ],
+  [
+   "Das Ergebnis lesen",
+   "Die große Zahl ist das Hauptergebnis, nach Kategorie eingefärbt; das Abzeichen nennt die Kategorie, und die farbige Skala zeigt, wo Sie zwischen den Grenzwerten liegen. Kacheln zeigen verwandte Werte, Tabellen vergleichen Formeln, und das Diagramm zeigt Makros, Koffein im Zeitverlauf oder Ihr Gewicht. Warnungen erscheinen gelb oder rot – etwa wenn das Kalorienziel unter Ihrem Grundumsatz liegt. Die Kopiertaste im Kopf des Ergebnisses kopiert es als Text."
+  ],
+  [
+   "Mahlzeiten, Ernährungstagebuch und eigene Lebensmittel",
+   "Wählen Sie im Mahlzeitenrechner ein Lebensmittel, geben Sie Gramm ein und drücken Sie „Hinzufügen“; rechts erscheinen Kalorien, Eiweiß, Fett, Kohlenhydrate und ein Diagramm. Das Ernährungstagebuch tut dasselbe nach Datum und Mahlzeit, vergleicht den Tag mit Ihrem Tagesziel aus „Kalorien und Makros“ und zeigt die letzten sieben Tage. Eigene Lebensmittel (Werte pro 100 g) fügen Sie in der Karte „Eigene Lebensmittel“ hinzu; sie erscheinen in den Listen."
+  ],
+  [
+   "Gewichtstagebuch",
+   "Wählen Sie „Gewichtstagebuch“, geben Sie Datum, Gewicht und optional Taille und Notiz ein und drücken Sie „Eintrag hinzufügen“ (ein Eintrag pro Datum – ein neuer ersetzt den alten). Das Diagramm zeigt den Verlauf; Kacheln zeigen Veränderung, Wochentempo, Minimum, Maximum und Ihren aktuellen BMI. Ein Tagebuch als CSV (Datum, Gewicht in kg, Taille in cm, Notiz) lässt sich mit „Import“ laden und mit „Export“ herunterladen."
+  ],
+  [
+   "Kinder, Schwangerschaft und die Formeln",
+   "Der Kinder-BMI nutzt die offiziellen monatlichen WHO-2007-Tabellen für 5–19 Jahre und zeigt z-Wert, Perzentile und die WHO-Grenzen für das genaue Alter; Geschlecht, Alter, Größe und Gewicht des Kindes werden dort eingegeben. Schwangerschaft und Eisprung zählen ab dem ersten Tag der letzten Periode (Naegele-Regel). Jedes Ergebnis nennt seine Formel in der Fußzeile: Mifflin–St Jeor für Energie, US-Navy-Methode für Körperfett, Tanaka und Karvonen für die Herzfrequenz, ACC/AHA 2017 für den Blutdruck, Widmark für den Blutalkohol (in Promille)."
+  ],
+  [
+   "Wassererinnerungen und Gesundheitskarte",
+   "Wählen Sie im Wasserrechner, wie oft erinnert werden soll: Eine Meldung erscheint auf der Seite, solange sie offen ist, und auch als Systembenachrichtigung, wenn Sie es erlauben. Die Karte „Gesundheitskarte“ legt einen Titel (z. B. Ihren Namen) in einer beliebigen Schrift der Website und eine Akzentfarbe fest; „Gesundheitskarte drucken“ druckt Ihre wichtigsten Werte und die letzten Tagebucheinträge auf einer Seite."
+  ],
+  [
+   "Export, Import, Rückgängig und Journal",
+   "„Export“ druckt die Gesundheitskarte, lädt das Tagebuch und das Ernährungstagebuch als CSV, das Diagramm als PNG herunter oder speichert alles als Projekt (.json). „Import“ lädt ein Projekt oder ein Tagebuch-CSV; „Nicht gespeicherte Arbeit wiederherstellen“ holt dort zurück, was in diesem Browser automatisch gespeichert wurde. Rückgängig und Wiederholen (Strg+Z, Strg+Y) gehen durch die Änderungen; Strg+S speichert das Projekt, Strg+P druckt die Karte. Das Journal listet jede Aktion. Alle Ergebnisse sind Schätzungen und ersetzen keinen Arzt."
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Per iniziare",
+   "Il risultato è a destra (in alto sul telefono) e si ricalcola mentre scrivi; le impostazioni sono a sinistra. Scegli un calcolatore nella scheda «Calcolatori», compila una volta il profilo — sesso, età, altezza e peso — e poi i campi del calcolatore scelto. Il profilo è comune a tutti i calcolatori, quindi cambiando i dati restano."
+  ],
+  [
+   "Trovare un calcolatore",
+   "I calcolatori sono raggruppati: Corpo, Alimentazione, Fitness, Salute, Bambini, Salute femminile e Diari. Scrivi nella ricerca per filtrare l'elenco per nome o descrizione; Invio apre il primo risultato. La scheda del profilo si attenua quando il calcolatore scelto non la usa (per esempio pressione o passo di corsa)."
+  ],
+  [
+   "Unità",
+   "Sotto il profilo passa tra metrico (cm, kg) e imperiale (pollici, libbre). Tutti i campi e i risultati seguono la scelta, compresi il diario e la scheda salute; i dati sono sempre conservati in metrico, quindi cambiare non perde nulla."
+  ],
+  [
+   "Leggere il risultato",
+   "Il numero grande è il risultato principale, colorato per categoria; il badge nomina la categoria e la scala colorata mostra dove ti trovi tra le soglie. I riquadri danno i valori correlati, le tabelle confrontano le formule e il grafico mostra i macro, la caffeina nel tempo o il tuo peso. Gli avvisi compaiono in giallo o rosso — per esempio quando l'obiettivo calorico è sotto il metabolismo basale. Il pulsante di copia nell'intestazione del risultato lo copia come testo."
+  ],
+  [
+   "Pasti, diario alimentare e alimenti personali",
+   "Nel costruttore di pasti scegli un alimento, inserisci i grammi e premi «Aggiungi»; a destra compaiono calorie, proteine, grassi, carboidrati e un grafico. Il diario alimentare fa lo stesso per data e pasto, confronta la giornata con l'obiettivo di «Calorie e macro» e mostra gli ultimi sette giorni. Aggiungi i tuoi alimenti (valori per 100 g) nella scheda «Alimenti personali»; compaiono negli elenchi."
+  ],
+  [
+   "Diario del peso",
+   "Scegli «Diario del peso», inserisci data, peso e facoltativamente vita e nota, e premi «Aggiungi voce» (una voce per data: una nuova sostituisce la vecchia). Il grafico mostra l'andamento; i riquadri mostrano variazione, ritmo settimanale, minimo, massimo e IMC attuale. Un diario CSV (data, peso in kg, vita in cm, nota) si carica con «Importa» e si scarica con «Esporta»."
+  ],
+  [
+   "Bambini, gravidanza e formule",
+   "L'IMC dei bambini usa le tabelle mensili ufficiali OMS 2007 per 5–19 anni e mostra punteggio z, percentile e soglie OMS per l'età esatta; sesso, età, altezza e peso del bambino si inseriscono lì. Gravidanza e ovulazione si contano dal primo giorno dell'ultima mestruazione (regola di Naegele). Ogni risultato cita la sua formula in fondo: Mifflin–St Jeor per l'energia, metodo US Navy per il grasso, Tanaka e Karvonen per il polso, ACC/AHA 2017 per la pressione, Widmark per l'alcol nel sangue (per mille)."
+  ],
+  [
+   "Promemoria dell'acqua e scheda salute",
+   "Nel calcolatore «Acqua» scegli ogni quanto ricordare: un messaggio compare nella pagina finché è aperta, e una notifica di sistema se la consenti. La scheda «Scheda salute» imposta un titolo (per esempio il tuo nome) in qualsiasi carattere del sito e un colore d'accento; «Stampa scheda salute» stampa i dati principali e le ultime voci del diario su una pagina."
+  ],
+  [
+   "Esporta, importa, annulla e registro",
+   "«Esporta» stampa la scheda salute, scarica il diario del peso e quello alimentare in CSV, il grafico in PNG o salva tutto come progetto (.json). «Importa» carica un progetto o un CSV del diario; «Ripristina il lavoro non salvato» recupera ciò che è stato salvato automaticamente in questo browser. Annulla e Ripeti (Ctrl+Z, Ctrl+Y) scorrono le modifiche; Ctrl+S salva il progetto, Ctrl+P stampa la scheda. Il registro elenca ogni azione. Tutti i risultati sono stime e non sostituiscono un medico."
+  ]
+ ]
+}
