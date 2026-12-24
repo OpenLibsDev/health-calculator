@@ -274,7 +274,7 @@ function buildInputs() {
         box.appendChild(wrap);
     }
     const usesProfile = ["childbmi", "preg", "ovul", "pace", "orm", "bp", "a1c", "sleep", "caffeine", "smoke", "meal"].indexOf(id) < 0;
-    $("profileCard").classList.toggle("opacity-50", !usesProfile);
+    // the profile stays as it is (it is used by the other calculators and can be changed here); only a note says so
     $("profileHint").classList.toggle("d-none", usesProfile);
     $("customCard").classList.toggle("d-none", !(id === "meal" || id === "foodlog"));
     if (!box.childNodes.length) box.appendChild(h("div", "text-secondary small", t("hint.profileOnly")));
