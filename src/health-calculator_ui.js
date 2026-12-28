@@ -637,17 +637,14 @@ function exportFoodLog() {
 function exportChart() {
     if (!chart || $("chartWrap").classList.contains("d-none")) { exportWarn(t("warn.noChart")); return; }
     exportWarn("");
-    // the chart as shown, sharp (at least twice the screen's pixels) and on the page's own background: its canvas is
-    // see-through and its text has the theme's color (light in the dark theme), unreadable on a white page
+    // the chart as shown, sharp (at least twice the screen's pixels): its background transparent, as every canvas of the
+    // site by default, and its text and lines in the theme's colors (light in the dark theme), as they are seen
     const was = chart.options.devicePixelRatio;
     chart.options.devicePixelRatio = Math.max(2, window.devicePixelRatio || 1);
     chart.resize();
     const src = $("chart"), c = document.createElement("canvas");
     c.width = src.width; c.height = src.height;
-    const x = c.getContext("2d");
-    x.fillStyle = getComputedStyle(document.body).getPropertyValue("--bs-body-bg").trim() || "#ffffff";
-    x.fillRect(0, 0, c.width, c.height);
-    x.drawImage(src, 0, 0);
+    c.getContext("2d").drawImage(src, 0, 0);
     chart.options.devicePixelRatio = was;
     chart.resize();
     c.toBlob(function (b) { if (b) saveFile(b, work.calc + "-chart-" + stamp() + ".png"); }, "image/png");
