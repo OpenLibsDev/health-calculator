@@ -14,7 +14,7 @@
   ],
   [
    "Reading the result",
-   "The big number is the main result, colored by its category; the badge names the category, and the colored scale shows where you are between the thresholds. Tiles give the related values, tables compare formulas, and the chart shows macros, caffeine over time or your weight. Warnings appear in yellow or red — for example when the calorie target is below your basal metabolic rate. The copy button in the result header copies it as text."
+   "The big number is the main result, colored by its category; the badge names the category, and the colored scale shows where you are between the thresholds. Tiles give the related values, tables compare formulas, and the chart shows macros, caffeine over time or your weight. Warnings appear in yellow or red — for example when the calorie target is below your basal metabolic rate. The copy button in the result header copies it as text. The speaker button next to it reads the result aloud with your device's voices."
   ],
   [
    "Meal builder, food log and custom foods",

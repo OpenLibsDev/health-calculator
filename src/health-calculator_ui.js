@@ -30,6 +30,7 @@ const H = HealthCalc;
 let work = H.normalizeWork({});
 let snapTimer = null, app = null;   // App-Kit: texts, intro, help, journal, undo/redo, autosave, shortcuts
 let chart = null, ChartLib = null, block = null, waterTimer = null;
+let reader = null;                 // "Read aloud" of the result (App-Kit: shared/read-aloud.js)
 
 function injectOwnCss() {
     if (document.querySelector('link[href$="health-calculator.css"]')) return;
@@ -396,6 +397,7 @@ async function drawChart(spec) {
     });
 }
 function renderResult() {
+    if (reader && reader.reading()) reader.stop();      // the result read so far is gone
     const id = work.calc, box = $("result");
     box.innerHTML = "";
     status("", "");
@@ -656,6 +658,44 @@ function resultText() {
     box.querySelectorAll("button").forEach(function (b) { b.remove(); });
     return calcName(work.calc) + "\n" + box.innerText.replace(/\n{3,}/g, "\n\n").trim() + "\n";
 }
+/* the result as it is read aloud: the calculator's name, the big number with its unit and what it means, the notes,
+   each tile ("label: value"), list item and table row; not the colored scale (the number says it) nor the chart */
+function resultBlocks() {
+    const out = [{ text: calcName(work.calc), el: $("previewTitle") }];
+    const line = function (el) {
+        return Array.from(el.children).filter(function (c) { return !c.matches("button, .hc-dot"); })
+            .map(function (c) { return c.innerText.trim(); }).filter(Boolean).join(", ");
+    };
+    function walk(el) {
+        if (el.matches("button, input, select, textarea, canvas, svg, .hc-scale, .hc-ticks, .hc-chart")) return;
+        if (el.querySelector("#heroValue, #heroBadge") && el.matches(".text-center")) {      // 24.2 kg/m². Normal weight. …
+            const kids = Array.from(el.children), v = el.querySelector("#heroValue");
+            let s = "";
+            kids.forEach(function (k, i) {
+                const tx = k.innerText.trim();
+                if (!tx) return;
+                if (v && i === 1 && kids[0] === v && !k.querySelector(".badge")) s += " " + tx;   // the unit after the number
+                else s += (s ? ". " : "") + tx;
+            });
+            out.push({ text: s, el: el });
+        } else if (el.matches(".row") && el.querySelector(".border.rounded")) {              // the tiles
+            el.querySelectorAll(".border.rounded").forEach(function (c) {
+                const p = Array.from(c.children).map(function (x) { return x.innerText.trim(); }).filter(Boolean);
+                out.push({ text: p.length > 1 ? p[0] + ": " + p.slice(1).join(" ") : p.join(""), el: c });
+            });
+        } else if (el.matches(".list-group")) {
+            el.querySelectorAll(".list-group-item").forEach(function (li) { out.push({ text: line(li), el: li }); });
+        } else if (el.matches("table, .table-responsive") || (el.querySelector("table") && !el.querySelector(".list-group"))) {
+            el.querySelectorAll("tr").forEach(function (tr) {
+                out.push({ text: Array.from(tr.cells).map(function (c) { return c.innerText.trim(); }).filter(Boolean).join(", "), el: tr });
+            });
+        } else if (el.children.length && Array.from(el.children).some(function (c) { return c.matches("div, ul, ol, table, p"); })) {
+            Array.from(el.children).forEach(walk);
+        } else if (el.innerText.trim()) out.push({ text: el.innerText, el: el });
+    }
+    Array.from($("result").children).forEach(walk);
+    return out;
+}
 async function copyResult() {
     try { await navigator.clipboard.writeText(resultText()); log("action", t("logCopied")); status("success", t("logCopied")); }
     catch (e) { log("error", String(e && e.message || e)); }
@@ -777,6 +817,11 @@ function wire() {
     $("chartPngBtn").addEventListener("click", exportChart);
     $("exportModal").addEventListener("show.bs.modal", function () { exportWarn(""); });
     $("copyBtn").addEventListener("click", copyResult);
+    // "Read aloud": the result in the page's language (a browser that cannot speak keeps the button hidden)
+    if (app.canRead && app.canRead()) {
+        $("readBtn").classList.remove("d-none");
+        reader = app.readAloud($("readBtn"), { blocks: resultBlocks, message: function (s) { if (s) status("warning", s); } });
+    }
     $("importSaveBtn").addEventListener("click", function () { const f = $("importProject").files[0]; if (f) importFile(f); });
     window.addEventListener("afterprint", function () { $("hcPrintArea").innerHTML = ""; });
     // this page's own keys (undo / redo, Ctrl+J… come from App-Kit): Ctrl+P prints the card, Ctrl+S saves the work file

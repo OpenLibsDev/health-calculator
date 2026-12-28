@@ -5,9 +5,10 @@
   Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (health-calculator.html) replaces the block here.
 -->
 
-<!-- the name of the open calculator (set by the interface) and the Copy button -->
+<!-- the name of the open calculator (set by the interface), "Read aloud" (shown where the browser can speak) and Copy -->
 <template data-block="result-actions">
   <span class="small text-secondary text-truncate" id="previewTitle"></span>
+  <button type="button" class="btn btn-sm btn-outline-secondary d-none" id="readBtn" aria-pressed="false" title="Read aloud"><i class="bi bi-volume-up" aria-hidden="true"></i></button>
   <button type="button" class="btn btn-sm btn-outline-secondary" id="copyBtn" data-i18n-title="btn.copy" title="Copy the result"><i class="bi bi-clipboard" aria-hidden="true"></i></button>
 </template>
 
