@@ -6,7 +6,7 @@
  "tbJournal": "Zapisnik",
  "close": "Zatvori",
  "importTitle": "Uvoz",
- "importDesc": "Učitajte projekt spremljen s „Izvezi” ili dnevnik težine u CSV-u (datum, težina u kg, struk u cm, bilješka).",
+ "importDesc": "Učitajte projekt spremljen putem „Izvoz” ili dnevnik težine u CSV-u (datum, težina u kg, struk u cm, bilješka).",
  "importProject": "Projekt (.json) ili dnevnik (.csv)",
  "restoreWork": "Vrati nespremljeni rad",
  "importLoad": "Učitaj",

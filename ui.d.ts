@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/health-calculator 1.1.0: the app (src/health-calculator_ui.js) - the library and its interface.
+// Type definitions for @openlibsdev/health-calculator 1.1.1: the app (src/health-calculator_ui.js) - the library and its interface.
 // Documentation: https://openlibs.dev/en/lib/health-calculator/
 
 import HealthCalculator from "./index.js";

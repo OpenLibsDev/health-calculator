@@ -6,7 +6,7 @@
  "tbJournal": "Dziennik",
  "close": "Zamknij",
  "importTitle": "Import",
- "importDesc": "Wczytaj projekt zapisany przez „Eksportuj” lub dziennik wagi w CSV (data, waga w kg, talia w cm, notatka).",
+ "importDesc": "Wczytaj projekt zapisany przez „Eksport” lub dziennik wagi w CSV (data, waga w kg, talia w cm, notatka).",
  "importProject": "Projekt (.json) lub dziennik (.csv)",
  "restoreWork": "Przywróć niezapisaną pracę",
  "importLoad": "Wczytaj",

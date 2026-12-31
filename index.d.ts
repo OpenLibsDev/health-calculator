@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/health-calculator 1.1.0: the library (src/health-calculator.js).
+// Type definitions for @openlibsdev/health-calculator 1.1.1: the library (src/health-calculator.js).
 // Made from the library's own exports. Documentation: https://openlibs.dev/en/lib/health-calculator/
 
 /** Health calculators: BMI, ideal weight, body fat, calories, heart rate zones, WHO child growth, pregnancy and others, plus a food log and a weight diary. Pure functions, no network. */

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+- Texts only: in Czech, German, Persian, Croatian and Polish, `importDesc` (the text of the Import window) quotes the “Export” button as it is labelled.
+- Takes `@openlibsdev/app-kit` 1.2.0 or later (before: 1.0.0 or later).
+- Release notes: https://openlibs.dev/en/blog/library-updates-os-1-1-0/#health-calculator
+
 ## 1.1.0
 
 - The inputs have no default personal figures any more: they start empty, and a result without its figures says what to enter.

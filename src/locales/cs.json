@@ -6,7 +6,7 @@
  "tbJournal": "Deník",
  "close": "Zavřít",
  "importTitle": "Import",
- "importDesc": "Načtěte projekt uložený přes „Exportovat“ nebo deník hmotnosti v CSV (datum, hmotnost v kg, pas v cm, poznámka).",
+ "importDesc": "Načtěte projekt uložený přes „Export“ nebo deník hmotnosti v CSV (datum, hmotnost v kg, pas v cm, poznámka).",
  "importProject": "Projekt (.json) nebo deník (.csv)",
  "restoreWork": "Obnovit neuloženou práci",
  "importLoad": "Načíst",

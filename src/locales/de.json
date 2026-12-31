@@ -6,7 +6,7 @@
  "tbJournal": "Protokoll",
  "close": "Schließen",
  "importTitle": "Import",
- "importDesc": "Ein mit „Exportieren“ gespeichertes Projekt laden oder ein Gewichtstagebuch als CSV (Datum, Gewicht in kg, Taille in cm, Notiz).",
+ "importDesc": "Ein mit „Export“ gespeichertes Projekt laden oder ein Gewichtstagebuch als CSV (Datum, Gewicht in kg, Taille in cm, Notiz).",
  "importProject": "Projekt (.json) oder Tagebuch (.csv)",
  "restoreWork": "Nicht gespeicherte Arbeit wiederherstellen",
  "importLoad": "Laden",
